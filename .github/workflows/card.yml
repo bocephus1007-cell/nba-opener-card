@@ -25,5 +25,5 @@ jobs:
       - name: Save openers, ledger, card
         run: |
           git config user.name "nba-card-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -A data "NBA CARD - latest.txt" "NBA CARD - latest.csv" "NBA NEW PLAYS.txt" 2>/dev/null || true
+          for f in data "NBA CARD - latest.txt" "NBA CARD - latest.csv" "NBA NEW PLAYS.txt"; do [ -e "$f" ] && git add -A "$f"; done
           git diff --cached --quiet || (git commit -m "card run $(date -u +%F_%H%M)" && git push)
