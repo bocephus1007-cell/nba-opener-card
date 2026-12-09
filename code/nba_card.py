@@ -136,14 +136,22 @@ def alert(msgs):
           f"$n.ShowBalloonTip(30000, 'NBA new plays', '{body}', 'Info'); Start-Sleep -Seconds 30; $n.Dispose()")
     subprocess.Popen(['powershell', '-NoProfile', '-WindowStyle', 'Hidden', '-Command', ps])
 
+LAST = os.path.join(DATA, 'last_odds_pull.txt')
+def too_soon():
+    """Cloud: GitHub drops many scheduled runs, so the workflow fires every 20 min and we pull odds at most every NBA_MIN_GAP_MIN."""
+    gap = float(os.environ.get('NBA_MIN_GAP_MIN', 0) or 0)
+    if not gap or not os.path.exists(LAST) or os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch': return False
+    return (now_ct() - pd.Timestamp(open(LAST).read().strip())).total_seconds() < gap * 60
+
 def main():
+    if too_soon(): print('Last odds pull was under NBA_MIN_GAP_MIN minutes ago: skipping this run.'); return
     if not FAST:
         if os.environ.get('NBA_BOX_SOURCE') == 'espn':                      # cloud: stats.nba.com blocks datacenter IPs
             import espn_update; espn_update.update(DATA)
         else: nba_pull.pull(nba_pull.CURRENT)
     G = M.load_team()
     (Rs, mu, mup, h), (Rt, mut, mupt, ht), asof, cnt = ratings(G)
-    L = openers(parse_odds(pull_odds(), team_names()))
+    L = openers(parse_odds(pull_odds(), team_names())); open(LAST, 'w').write(now_ct().isoformat())
     NOW = now_ct(); L = L[(L.tip > NOW - pd.Timedelta(minutes=5)) & (L.tip < NOW + pd.Timedelta(hours=LOOK_H))].sort_values('tip')
     rows = []
     for r in L.itertuples():

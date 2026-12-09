@@ -1,8 +1,9 @@
 name: NBA opener card
 on:
   schedule:
-    - cron: '7 14-23 * * *'     # hourly 8 AM - 5 PM CT (CST = UTC-6)
-    - cron: '7 0-5 * * *'       # hourly 6 PM - 11 PM CT
+    # GitHub skips many scheduled runs on quiet repos, so fire every 20 min; the card pulls odds at most every 50 min.
+    - cron: '*/20 13-23 * * *'  # 7 AM - 5:59 PM CT (CST = UTC-6)
+    - cron: '*/20 0-5 * * *'    # 6 PM - 11:59 PM CT
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -21,6 +22,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NBA_BOX_SOURCE: espn
+          NBA_MIN_GAP_MIN: '50'
         run: python code/nba_card.py
       - name: Save openers, ledger, card
         run: |
