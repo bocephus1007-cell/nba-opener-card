@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Wed 12/09 03:58 PM CT | ratings thru 2026-12-08 | 7 games in next 40h
+NBA OPENER CARD - run Wed 12/09 05:02 PM CT | ratings thru 2026-12-08 | 9 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 0 graded | vs bet-at 0-0-0 | vs opener 0-0-0 | 0 pending
 Ledger SIDE: 0 graded | vs bet-at 0-0-0 | vs opener 0-0-0 | 0 pending
@@ -9,9 +9,11 @@ TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
   12-10 18:10  NYK @ CHA     209.9 /  207.5 /  206.5   +2.4  108.2-101.7   +6.5 /  +4.5  3-2  
-  12-10 18:10  CHI @ ORL     222.7 /  221.5 /  221.5   +1.2  108.3-114.4   -6.1 /  -8.5  2-3  
-  12-10 18:10  IND @ WAS     230.8 /  232.5 /  231.5   -1.7  117.0-113.8   +3.2 /  +4.5  2-3  
+  12-10 18:10  CHI @ ORL     222.7 /  221.5 /  221.5   +1.2  108.3-114.4   -6.1 /  -7.8  2-3  
+  12-10 18:10  DET @ PHI     215.0 /  214.5 /  214.5   +0.5  108.8-106.2   +2.6 /  -5.5  4-5  
+  12-10 18:10  IND @ WAS     230.8 /  232.5 /  231.5   -1.7  117.0-113.8   +3.2 /  +5.5  2-3  
   12-10 18:40  NOP @ BKN     230.1 /  231.0 /  230.5   -0.9  114.6-115.5   -0.9 /  -1.5  2-2  
+  12-10 18:40  CLE @ MIA     239.2 /  237.5 /  237.5   +1.7  118.2-121.0   -2.8 /  -1.5  3-2  
   12-10 19:10  TOR @ MIL     228.0 /  226.0 /  224.5   +2.0  117.2-110.8   +6.4 /  +6.5  2-3  
   12-10 20:10  OKC @ PHX     221.0 /  221.5 /  221.5   -0.5  111.7-109.4   +2.3 /  +2.5  3-3  
   12-10 21:40  HOU @ LAC     221.5 /  222.0 /  220.5   -0.5  115.5-105.9   +9.6 /  +9.5  3-3  
