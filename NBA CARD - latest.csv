@@ -1,2 +1,2 @@
 event_id,tip_ct,game,home,away,model_total,open_total,cur_total,edge_cur,edge_open,pick,model_home_tt,model_away_tt,model_spread,open_spread,cur_spread,rest_home,rest_away,b2b,rest_flag,games_min
-dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-11 19:10,SAS @ BOS,BOS,SAS,214.6,211.0,214.0,0.6,3.6,,107.1,107.4,0.3,2.5,2.25,2,2,,,24
+dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-11 19:10,SAS @ BOS,BOS,SAS,214.6,211.0,214.25,0.3,3.6,,107.1,107.4,0.3,2.5,2.5,2,2,,,24
