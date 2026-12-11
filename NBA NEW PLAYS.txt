@@ -2,3 +2,5 @@
 DEN @ GSW UNDER 231.5 (model 224.8, tip 21:10 CT)
 --- 12/10 08:47 AM CT
 MIN @ SAC OVER 215.5 (model 222.5, tip 21:10 CT)
+--- 12/11 12:58 PM CT
+MIL @ MEM MEM -8.5 (rest 1-3, tip 16:10 CT)

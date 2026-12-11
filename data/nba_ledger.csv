@@ -1,3 +1,4 @@
 event_id,market,tip_ct,game,home,away,pick,model_line,open_line,flag_time_ct,bet_at,edge_at_bet,rest_home,rest_away,home_pts,away_pts,res_open,res_bet,status
 082229b34046755cce9df8b6652744d5,TOTAL,2026-12-10 21:10,DEN @ GSW,GSW,DEN,UNDER,224.8,231.5,2026-12-09 19:29,231.5,-6.7,2,3,142.0,117.0,L,L,graded
 ab300cf206757206cdec046fb0c4c002,TOTAL,2026-12-10 21:10,MIN @ SAC,SAC,MIN,OVER,222.5,217.5,2026-12-10 08:47,215.5,7.0,3,3,109.0,106.0,L,L,graded
+2bc28d93b1ed10f1fe59e33cbcff8120,SIDE,2026-12-12 16:10,MIL @ MEM,MEM,MIL,MEM,-11.5,-8.5,2026-12-11 12:58,-8.5,3.0,3,1,,,,,open
