@@ -701,3 +701,11 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,POR,Portland Trail Blazers,espn401938765,2026-12-10,POR @ DAL,,240,34,101,,,,,14,19,,26,,,,,,26,,95,,,Regular Season
 ,,PHX,Phoenix Suns,espn401937113,2026-12-10,PHX vs. OKC,,240,36,86,,,,,20,24,,15,,,,,,12,,104,,,Regular Season
 ,,OKC,Oklahoma City Thunder,espn401937113,2026-12-10,OKC @ PHX,,240,46,95,,,,,19,22,,21,,,,,,11,,123,,,Regular Season
+,,GSW,Golden State Warriors,espn401937114,2026-12-10,GSW vs. DEN,,240,55,93,,,,,11,15,,14,,,,,,19,,142,,,Regular Season
+,,DEN,Denver Nuggets,espn401937114,2026-12-10,DEN @ GSW,,240,41,83,,,,,23,29,,7,,,,,,14,,117,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401937115,2026-12-10,LAL vs. UTA,,240,42,86,,,,,28,42,,12,,,,,,17,,119,,,Regular Season
+,,UTA,Utah Jazz,espn401937115,2026-12-10,UTA @ LAL,,240,47,85,,,,,14,17,,10,,,,,,25,,120,,,Regular Season
+,,SAC,Sacramento Kings,espn401937116,2026-12-10,SAC vs. MIN,,240,38,90,,,,,23,27,,16,,,,,,16,,109,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401937116,2026-12-10,MIN @ SAC,,240,35,86,,,,,23,33,,14,,,,,,17,,106,,,Regular Season
+,,LAC,LA Clippers,espn401937117,2026-12-10,LAC vs. HOU,,240,39,89,,,,,23,29,,12,,,,,,13,,113,,,Regular Season
+,,HOU,Houston Rockets,espn401937117,2026-12-10,HOU @ LAC,,240,43,90,,,,,22,31,,10,,,,,,14,,127,,,Regular Season
