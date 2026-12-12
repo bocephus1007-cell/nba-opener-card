@@ -6,3 +6,5 @@ MIN @ SAC OVER 215.5 (model 222.5, tip 21:10 CT)
 MIL @ MEM MEM -8.5 (rest 1-3, tip 16:10 CT)
 --- 12/12 08:16 AM CT
 ATL @ POR UNDER 228.5 (model 222.0, tip 21:10 CT)
+--- 12/12 12:30 PM CT
+CHA @ WAS OVER 214.5 (model 220.8, tip 18:10 CT)
