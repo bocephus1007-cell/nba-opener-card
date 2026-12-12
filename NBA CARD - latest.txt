@@ -1,21 +1,21 @@
-NBA OPENER CARD - run Fri 12/11 10:54 PM CT | ratings thru 2026-12-10 | 8 games in next 40h
+NBA OPENER CARD - run Sat 12/12 12:25 AM CT | ratings thru 2026-12-11 | 8 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 2 graded | vs bet-at 0-2-0 | vs opener 0-2-0 | 0 pending
 Ledger SIDE: 0 graded | vs bet-at 0-0-0 | vs opener 0-0-0 | 1 pending
 
 REST PLAYS (home spread)
-  12-12 16:10  MIL @ MEM    MEM -8.5  (opener -8.5; rest away 1 / home 3; model -11.5)
+  12-12 16:10  MIL @ MEM    MEM -9.5  (opener -8.5; rest away 1 / home 3; model -11.6)
 
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-12 16:10  MIL @ MEM     226.1 /  226.5 /  226.5   -0.4  107.3-118.8  -11.5 /  -8.5  1-3  REST+2 HOME
-  12-12 18:10  CHA @ WAS     220.6 /  217.2 /  215.5   +3.4  110.0-110.6   -0.6 /  +0.2  1-1  
-  12-12 18:40  ORL @ PHI     214.8 /  215.2 /  216.5   -0.5  106.3-108.5   -2.2 /  -3.5  1-1  
-  12-12 19:10  GSW @ CLE     228.8 /  233.5 /  234.5   -4.7  115.2-113.6   +1.6 /  -3.0  1-1  
-  12-12 19:40  NYK @ MIA     225.7 /  224.0 /  224.5   +1.7  112.4-113.3   -0.9 /  -2.5  1-1  
-  12-12 20:10  MIN @ PHX     220.0 /  216.5 /  220.5   +3.5  113.2-106.8   +6.4 /  +2.5  1-1  
-  12-12 20:40  DEN @ UTA     232.5 /  235.2 /  231.5   -2.7  117.0-115.5   +1.4 /  +5.5  1-1  
-  12-12 21:10  ATL @ POR     221.7 /  227.5 /  225.5   -5.8  109.7-112.1   -2.4 /  -1.5  3-1  REST+2 AWAY
+  12-12 16:10  MIL @ MEM     226.3 /  226.8 /  226.5   -0.5  107.4-118.9  -11.6 /  -9.5  1-3  REST+2 HOME
+  12-12 18:10  CHA @ WAS     220.8 /  217.0 /  215.5   +3.8  110.1-110.7   -0.6 /  -0.5  1-1  
+  12-12 18:40  ORL @ PHI     214.8 /  215.2 /  216.5   -0.5  106.3-108.5   -2.3 /  -3.5  1-1  
+  12-12 19:10  GSW @ CLE     228.8 /  233.5 /  234.5   -4.7  115.1-113.6   +1.5 /  -3.0  1-1  
+  12-12 19:40  NYK @ MIA     225.6 /  223.5 /  224.5   +2.1  112.3-113.2   -0.9 /  -2.5  1-1  
+  12-12 20:10  MIN @ PHX     219.9 /  216.5 /  220.5   +3.4  113.1-106.8   +6.3 /  +2.2  1-1  
+  12-12 20:40  DEN @ UTA     232.6 /  235.5 /  231.5   -2.9  117.0-115.6   +1.4 /  +5.5  1-1  
+  12-12 21:10  ATL @ POR     222.0 /  227.5 /  225.5   -5.5  109.8-112.2   -2.4 /  -1.5  3-1  REST+2 AWAY
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
