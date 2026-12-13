@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Sat 12/12 07:33 PM CT | ratings thru 2026-12-11 | 10 games in next 40h
+NBA OPENER CARD - run Sat 12/12 09:24 PM CT | ratings thru 2026-12-11 | 6 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 2 graded | vs bet-at 0-2-0 | vs opener 0-2-0 | 2 pending
 Ledger SIDE: 0 graded | vs bet-at 0-0-0 | vs opener 0-0-0 | 1 pending
@@ -8,15 +8,11 @@ REST PLAYS: none
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-12 19:40  NYK @ MIA     225.6 /  220.5 /  224.5   +5.1  112.3-113.2   -0.9 /  -1.5  1-1  
-  12-12 20:10  MIN @ PHX     219.9 /  215.0 /  220.5   +4.9  113.1-106.8   +6.3 /  +1.2  1-1  
-  12-12 20:40  DEN @ UTA     232.6 /  236.2 /  231.5   -3.7  117.0-115.6   +1.4 /  +5.5  1-1  
-  12-12 21:10  ATL @ POR     222.0 /  227.5 /  225.5   -5.5  109.8-112.2   -2.4 /  -1.5  3-1  REST+2 AWAY
-  12-13 14:10  BOS @ BKN     211.4 /  211.0 /  211.0   +0.4  111.7- 99.7  +12.0 /  +8.5  1-2  
-  12-13 14:40  TOR @ OKC     223.4 /  224.5 /  224.5   -1.1  110.0-113.4   -3.5 /  -4.5  2-2  
-  12-13 16:10  DET @ IND     217.0 /  218.5 /  217.5   -1.5  111.6-105.5   +6.1 /  -1.5  2-2  
-  12-13 17:10  HOU @ CHI     229.8 /  225.5 /  225.5   +4.3  120.8-109.0  +11.8 / +10.5  2-2  
-  12-13 18:10  LAC @ SAS     220.3 /  222.5 /  222.5   -2.2  103.5-116.8  -13.3 /  -7.5  2-1  
-  12-13 20:10  NOP @ SAC     228.5 /  229.5 /  229.5   -1.0  115.1-113.4   +1.7 /  +4.2  2-2  
+  12-13 14:10  BOS @ BKN     211.4 /  212.0 /  211.0   -0.6  111.7- 99.7  +12.0 /  +8.5  1-2  
+  12-13 14:40  TOR @ OKC     223.4 /  223.5 /  224.5   -0.1  110.0-113.4   -3.5 /  -4.5  2-2  
+  12-13 16:10  DET @ IND     217.0 /  218.0 /  217.5   -1.0  111.6-105.5   +6.1 /  -1.5  2-2  
+  12-13 17:10  HOU @ CHI     229.8 /  226.0 /  225.5   +3.8  120.8-109.0  +11.8 / +10.5  2-2  
+  12-13 18:10  LAC @ SAS     220.3 /  222.5 /  222.5   -2.2  103.5-116.8  -13.3 /  -6.5  2-1  
+  12-13 20:10  NOP @ SAC     228.5 /  230.5 /  229.5   -2.0  115.1-113.4   +1.7 /  +3.5  2-2  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
