@@ -711,3 +711,19 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,HOU,Houston Rockets,espn401937117,2026-12-10,HOU @ LAC,,240,43,90,,,,,22,31,,10,,,,,,14,,127,,,Regular Season
 ,,BOS,Boston Celtics,espn401909456,2026-12-11,BOS vs. SAS,,240,34,98,,,,,11,14,,17,,,,,,5,,94,,,Regular Season
 ,,SAS,San Antonio Spurs,espn401909456,2026-12-11,SAS @ BOS,,240,32,79,,,,,9,14,,5,,,,,,12,,84,,,Regular Season
+,,MEM,Memphis Grizzlies,espn401910090,2026-12-12,MEM vs. MIL,,240,50,90,,,,,17,23,,12,,,,,,17,,136,,,Regular Season
+,,MIL,Milwaukee Bucks,espn401910090,2026-12-12,MIL @ MEM,,240,38,87,,,,,9,11,,5,,,,,,14,,103,,,Regular Season
+,,WAS,Washington Wizards,espn401910091,2026-12-12,WAS vs. CHA,,240,33,81,,,,,14,16,,12,,,,,,16,,90,,,Regular Season
+,,CHA,Charlotte Hornets,espn401910091,2026-12-12,CHA @ WAS,,240,34,89,,,,,14,16,,18,,,,,,18,,96,,,Regular Season
+,,PHI,Philadelphia 76ers,espn401910092,2026-12-12,PHI vs. ORL,,240,33,80,,,,,25,34,,10,,,,,,14,,100,,,Regular Season
+,,ORL,Orlando Magic,espn401910092,2026-12-12,ORL @ PHI,,240,39,82,,,,,24,28,,12,,,,,,18,,118,,,Regular Season
+,,CLE,Cleveland Cavaliers,espn401910093,2026-12-12,CLE vs. GSW,,240,41,86,,,,,14,22,,10,,,,,,15,,106,,,Regular Season
+,,GSW,Golden State Warriors,espn401910093,2026-12-12,GSW @ CLE,,240,41,76,,,,,19,26,,6,,,,,,22,,116,,,Regular Season
+,,MIA,Miami Heat,espn401910094,2026-12-12,MIA vs. NYK,,240,36,83,,,,,16,27,,15,,,,,,17,,104,,,Regular Season
+,,NYK,New York Knicks,espn401910094,2026-12-12,NYK @ MIA,,240,35,96,,,,,12,18,,17,,,,,,12,,98,,,Regular Season
+,,PHX,Phoenix Suns,espn401910095,2026-12-12,PHX vs. MIN,,240,44,83,,,,,21,25,,8,,,,,,12,,119,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401910095,2026-12-12,MIN @ PHX,,240,47,84,,,,,19,28,,12,,,,,,13,,131,,,Regular Season
+,,UTA,Utah Jazz,espn401910096,2026-12-12,UTA vs. DEN,,240,45,93,,,,,19,24,,12,,,,,,20,,123,,,Regular Season
+,,DEN,Denver Nuggets,espn401910096,2026-12-12,DEN @ UTA,,240,49,89,,,,,23,29,,6,,,,,,10,,137,,,Regular Season
+,,POR,Portland Trail Blazers,espn401910097,2026-12-12,POR vs. ATL,,240,43,90,,,,,9,13,,11,,,,,,18,,114,,,Regular Season
+,,ATL,Atlanta Hawks,espn401910097,2026-12-12,ATL @ POR,,240,42,93,,,,,21,26,,13,,,,,,13,,121,,,Regular Season
