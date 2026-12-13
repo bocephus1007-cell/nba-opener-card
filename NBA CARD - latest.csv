@@ -1,4 +1,4 @@
 event_id,tip_ct,game,home,away,model_total,open_total,cur_total,edge_cur,edge_open,pick,model_home_tt,model_away_tt,model_spread,open_spread,cur_spread,rest_home,rest_away,b2b,rest_flag,games_min
-668bd6ef9185b18eeb7e2c05a9e32f55,2026-12-13 17:10,HOU @ CHI,CHI,HOU,229.6,225.5,227.5,2.1,4.1,,108.8,120.8,11.9,10.5,10.5,2,2,,,23
-ad23131e87eabaccf5cc629e9f93d8e3,2026-12-13 18:10,LAC @ SAS,SAS,LAC,220.0,222.5,220.5,-0.5,-2.5,,116.6,103.4,-13.1,-7.5,-6.25,1,2,,,23
+ad23131e87eabaccf5cc629e9f93d8e3,2026-12-13 18:10,LAC @ SAS,SAS,LAC,220.0,222.5,218.5,1.5,-2.5,,116.6,103.4,-13.1,-7.5,-9.5,1,2,,,23
 06790e6c20f16ac2be8cda9f8a0f53a5,2026-12-13 20:10,NOP @ SAC,SAC,NOP,228.1,229.5,230.5,-2.4,-1.4,,113.2,114.9,1.8,4.25,4.5,2,2,,,23
+8c46b2e825f00219fbdec92b9216d252,2026-12-14 18:10,PHI @ ORL,ORL,PHI,215.3,209.5,209.5,5.8,5.8,,108.6,106.7,-2.0,2.5,2.5,1,1,,,23
