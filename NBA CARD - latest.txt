@@ -1,15 +1,19 @@
-NBA OPENER CARD - run Sun 12/13 07:26 PM CT | ratings thru 2026-12-12 | 3 games in next 40h
+NBA OPENER CARD - run Sun 12/13 09:19 PM CT | ratings thru 2026-12-12 | 6 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 4 graded | vs bet-at 0-4-0 | vs opener 0-4-0 | 0 pending
-Ledger SIDE: 1 graded | vs bet-at 1-0-0 | vs opener 1-0-0 | 0 pending
+Ledger SIDE: 1 graded | vs bet-at 1-0-0 | vs opener 1-0-0 | 1 pending
 
-REST PLAYS: none
+REST PLAYS (home spread)
+  12-14 19:10  MIL @ DAL    DAL -7.5  (opener -7.5; rest away 1 / home 3; model -10.1)
 
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-13 20:10  NOP @ SAC     228.1 /  230.8 /  229.5   -2.7  114.9-113.2   +1.8 /  +5.5  2-2  
-  12-14 18:10  PHI @ ORL     215.3 /  210.2 /  209.5   +5.1  106.7-108.6   -2.0 /  +2.5  1-1  
+  12-14 18:10  TOR @ CHA     216.0 /  210.5 /  210.5   +5.5  110.3-105.7   +4.6 /  +1.5  3-1  REST+2 AWAY
+  12-14 18:10  PHI @ ORL     215.3 /  210.5 /  209.5   +4.8  106.7-108.6   -2.0 /  +2.5  1-1  
+  12-14 18:40  WAS @ BOS     213.7 /  211.5 /  211.5   +2.2   99.1-114.6  -15.5 /  +nan  1-2  
+  12-14 19:10  MIL @ DAL     232.5 /  230.5 /  230.5   +2.0  111.2-121.3  -10.1 /  -7.5  1-3  REST+2 HOME
   12-14 19:10  GSW @ MEM     220.0 /  224.5 /  224.5   -4.5  107.7-112.3   -4.6 /  +1.5  1-1  
+  12-14 20:10  ATL @ PHX     224.3 /  222.5 /  222.5   +1.8  113.7-110.6   +3.0 /  -2.5  1-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
