@@ -727,3 +727,15 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,DEN,Denver Nuggets,espn401910096,2026-12-12,DEN @ UTA,,240,49,89,,,,,23,29,,6,,,,,,10,,137,,,Regular Season
 ,,POR,Portland Trail Blazers,espn401910097,2026-12-12,POR vs. ATL,,240,43,90,,,,,9,13,,11,,,,,,18,,114,,,Regular Season
 ,,ATL,Atlanta Hawks,espn401910097,2026-12-12,ATL @ POR,,240,42,93,,,,,21,26,,13,,,,,,13,,121,,,Regular Season
+,,BKN,Brooklyn Nets,espn401910098,2026-12-13,BKN vs. BOS,,240,34,79,,,,,19,22,,10,,,,,,20,,105,,,Regular Season
+,,BOS,Boston Celtics,espn401910098,2026-12-13,BOS @ BKN,,240,38,82,,,,,18,21,,8,,,,,,16,,115,,,Regular Season
+,,OKC,Oklahoma City Thunder,espn401910099,2026-12-13,OKC vs. TOR,,240,39,83,,,,,28,39,,8,,,,,,9,,116,,,Regular Season
+,,TOR,Toronto Raptors,espn401910099,2026-12-13,TOR @ OKC,,240,37,94,,,,,27,31,,17,,,,,,12,,110,,,Regular Season
+,,IND,Indiana Pacers,espn401910100,2026-12-13,IND vs. DET,,240,42,93,,,,,23,24,,16,,,,,,12,,122,,,Regular Season
+,,DET,Detroit Pistons,espn401910100,2026-12-13,DET @ IND,,240,35,78,,,,,25,35,,10,,,,,,16,,108,,,Regular Season
+,,CHI,Chicago Bulls,espn401910101,2026-12-13,CHI vs. HOU,,240,44,83,,,,,12,13,,7,,,,,,20,,115,,,Regular Season
+,,HOU,Houston Rockets,espn401910101,2026-12-13,HOU @ CHI,,240,45,91,,,,,12,14,,11,,,,,,14,,107,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910102,2026-12-13,SAS vs. LAC,,265,41,90,,,,,17,28,,9,,,,,,16,,111,,,Regular Season
+,,LAC,LA Clippers,espn401910102,2026-12-13,LAC @ SAS,,265,41,86,,,,,12,20,,6,,,,,,19,,106,,,Regular Season
+,,SAC,Sacramento Kings,espn401910103,2026-12-13,SAC vs. NOP,,240,36,86,,,,,23,29,,9,,,,,,18,,110,,,Regular Season
+,,NOP,New Orleans Pelicans,espn401910103,2026-12-13,NOP @ SAC,,240,43,87,,,,,26,34,,8,,,,,,14,,122,,,Regular Season
