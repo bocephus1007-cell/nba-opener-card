@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Tue 12/15 08:40 AM CT | ratings thru 2026-12-14 | 2 games in next 40h
+NBA OPENER CARD - run Tue 12/15 10:24 AM CT | ratings thru 2026-12-14 | 2 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 5 graded | vs bet-at 1-4-0 | vs opener 1-4-0 | 0 pending
 Ledger SIDE: 3 graded | vs bet-at 3-0-0 | vs opener 3-0-0 | 0 pending
@@ -9,6 +9,6 @@ TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
   12-15 19:11  SAS @ CLE     224.5 /  224.5 /  226.5   +0.0  117.1-107.4   +9.7 /  +4.5  1-2  
-  12-15 22:10  DEN @ POR     229.3 /  233.5 /  231.5   -4.2  112.5-116.9   -4.4 /  +1.5  2-2  
+  12-15 22:10  DEN @ POR     229.3 /  234.5 /  231.5   -5.2  112.5-116.9   -4.4 /  +2.0  2-2  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
