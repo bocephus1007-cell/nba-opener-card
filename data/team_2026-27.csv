@@ -759,3 +759,5 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,ATL,Atlanta Hawks,espn401910112,2026-12-14,ATL @ PHX,,240,37,86,,,,,18,20,,10,,,,,,16,,106,,,Regular Season
 ,,UTA,Utah Jazz,espn401910113,2026-12-14,UTA vs. MIN,,240,42,88,,,,,17,19,,5,,,,,,15,,115,,,Regular Season
 ,,MIN,Minnesota Timberwolves,espn401910113,2026-12-14,MIN @ UTA,,240,43,91,,,,,15,23,,16,,,,,,18,,119,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401910114,2026-12-14,LAL vs. NOP,,240,43,84,,,,,13,19,,10,,,,,,19,,111,,,Regular Season
+,,NOP,New Orleans Pelicans,espn401910114,2026-12-14,NOP @ LAL,,240,39,87,,,,,17,21,,14,,,,,,17,,103,,,Regular Season
