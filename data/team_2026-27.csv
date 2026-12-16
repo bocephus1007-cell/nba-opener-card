@@ -761,3 +761,5 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,MIN,Minnesota Timberwolves,espn401910113,2026-12-14,MIN @ UTA,,240,43,91,,,,,15,23,,16,,,,,,18,,119,,,Regular Season
 ,,LAL,Los Angeles Lakers,espn401910114,2026-12-14,LAL vs. NOP,,240,43,84,,,,,13,19,,10,,,,,,19,,111,,,Regular Season
 ,,NOP,New Orleans Pelicans,espn401910114,2026-12-14,NOP @ LAL,,240,39,87,,,,,17,21,,14,,,,,,17,,103,,,Regular Season
+,,CLE,Cleveland Cavaliers,espn401910115,2026-12-15,CLE vs. SAS,,240,36,77,,,,,28,34,,8,,,,,,17,,113,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910115,2026-12-15,SAS @ CLE,,240,41,90,,,,,23,31,,10,,,,,,8,,117,,,Regular Season
