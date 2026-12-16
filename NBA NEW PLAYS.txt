@@ -13,3 +13,5 @@ MIL @ DAL DAL -7.5 (rest 1-3, tip 19:10 CT)
 --- 12/13 11:15 PM CT
 MIN @ UTA OVER 222.5 (model 228.5, tip 20:10 CT)
 NOP @ LAL LAL -6.5 (rest 0-3, tip 21:10 CT)
+--- 12/15 06:05 PM CT
+GSW @ IND UNDER 234.5 (model 228.4, tip 18:10 CT)

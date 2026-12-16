@@ -1,18 +1,21 @@
-NBA OPENER CARD - run Tue 12/15 04:58 PM CT | ratings thru 2026-12-14 | 6 games in next 40h
+NBA OPENER CARD - run Tue 12/15 06:05 PM CT | ratings thru 2026-12-14 | 8 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
-Ledger TOTAL: 5 graded | vs bet-at 1-4-0 | vs opener 1-4-0 | 0 pending
+Ledger TOTAL: 5 graded | vs bet-at 1-4-0 | vs opener 1-4-0 | 1 pending
 Ledger SIDE: 3 graded | vs bet-at 3-0-0 | vs opener 3-0-0 | 0 pending
 
 REST PLAYS: none
 
-TOTAL PLAYS: none at 6+ right now
+TOTAL PLAYS
+  12-16 18:10  GSW @ IND    UNDER  234.5  (model 228.4, edge -6.1; opener 234.5)
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-15 19:11  SAS @ CLE     224.5 /  223.5 /  226.5   +1.0  117.1-107.4   +9.7 /  +5.5  1-2  
-  12-15 22:10  DEN @ POR     229.3 /  234.8 /  231.5   -5.4  112.5-116.9   -4.4 /  +2.0  2-2  
+  12-15 19:11  SAS @ CLE     224.5 /  222.5 /  226.5   +2.0  117.1-107.4   +9.7 /  +4.5  1-2  
+  12-15 22:10  DEN @ POR     229.3 /  234.5 /  231.5   -5.2  112.5-116.9   -4.4 /  +2.2  2-2  
   12-16 18:00  LAC @ CHA     212.7 /  212.5 /  212.5   +0.2  106.4-106.3   +0.1 /  -2.5  2-1  
   12-16 18:10  WAS @ BOS     216.7 /  216.5 /  215.5   +0.2  100.0-116.8  -16.8 / -11.5  1-1  
-  12-16 18:10  PHX @ DET     215.3 /  215.5 /  215.5   -0.2  104.3-111.0   -6.7 /  -4.5  1-1  
+  12-16 18:10  PHX @ DET     215.3 /  216.5 /  215.5   -1.2  104.3-111.0   -6.7 /  -4.5  1-1  
+  12-16 18:10  GSW @ IND     228.4 /  234.5 /  234.5   -6.1  114.6-113.8   +0.7 /  -1.5  1-2  
   12-16 19:10  MIA @ MEM     231.0 /  230.5 /  230.5   +0.5  113.8-117.2   -3.4 /  +2.5  1-1  
+  12-16 19:10  NYK @ NOP     220.4 /  220.5 /  220.5   -0.1  113.5-106.9   +6.6 /  +6.5  1-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
