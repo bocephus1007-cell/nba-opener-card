@@ -1,16 +1,16 @@
-NBA OPENER CARD - run Thu 12/17 11:25 AM CT | ratings thru 2026-12-16 | 3 games in next 40h
+NBA OPENER CARD - run Thu 12/17 12:57 PM CT | ratings thru 2026-12-16 | 3 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 6 graded | vs bet-at 1-5-0 | vs opener 1-5-0 | 0 pending
 Ledger SIDE: 3 graded | vs bet-at 3-0-0 | vs opener 3-0-0 | 1 pending
 
 REST PLAYS (home spread)
-  12-17 18:10  DAL @ PHI    PHI -8.5  (opener -5.5; rest away 0 / home 2; model +0.9)
+  12-17 18:10  DAL @ PHI    PHI -8.8  (opener -5.5; rest away 0 / home 2; model +0.9)
 
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-17 18:10  DAL @ PHI     225.2 /  225.5 /  224.5   -0.3  113.1-112.1   +0.9 /  -8.5  0-2  REST+2 HOME b2b:DAL
-  12-17 18:10  POR @ IND     225.7 /  227.5 /  225.5   -1.8  113.4-112.3   +1.1 /  +2.5  1-0  b2b:IND
-  12-17 20:10  ATL @ DEN     231.9 /  233.5 /  232.5   -1.6  115.9-116.1   -0.2 /  -4.5  2-1  
+  12-17 18:10  DAL @ PHI     225.2 /  224.5 /  224.5   +0.7  113.1-112.1   +0.9 /  -8.8  0-2  REST+2 HOME b2b:DAL
+  12-17 18:10  POR @ IND     225.7 /  227.2 /  225.5   -1.6  113.4-112.3   +1.1 /  +2.5  1-0  b2b:IND
+  12-17 20:10  ATL @ DEN     231.9 /  234.5 /  232.5   -2.6  115.9-116.1   -0.2 /  -4.5  2-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
