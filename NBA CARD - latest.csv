@@ -1,3 +1,4 @@
 event_id,tip_ct,game,home,away,model_total,open_total,cur_total,edge_cur,edge_open,pick,model_home_tt,model_away_tt,model_spread,open_spread,cur_spread,rest_home,rest_away,b2b,rest_flag,games_min
-bbac99a30df5c40cf51a325fe9bc2847,2026-12-17 18:10,DAL @ PHI,PHI,DAL,224.4,224.5,223.5,0.9,-0.1,,111.7,112.7,1.0,-5.5,-7.5,2,2,,,24
-1dd29cca19d34e7c3ce46c2f17be593f,2026-12-17 20:10,ATL @ DEN,DEN,ATL,232.1,232.5,232.5,-0.4,-0.4,,116.3,115.8,-0.5,-7.5,-5.5,1,2,,,24
+bbac99a30df5c40cf51a325fe9bc2847,2026-12-17 18:10,DAL @ PHI,PHI,DAL,225.2,224.5,223.5,1.7,0.7,,112.1,113.1,0.9,-5.5,-7.5,2,0,DAL,REST+2 HOME,25
+e70266663a38061d0040939fdb73dfbf,2026-12-17 18:10,POR @ IND,IND,POR,225.6,225.5,225.5,0.1,0.1,,112.3,113.4,1.1,1.5,1.5,0,1,IND,,26
+1dd29cca19d34e7c3ce46c2f17be593f,2026-12-17 20:10,ATL @ DEN,DEN,ATL,231.9,232.5,234.5,-2.6,-0.6,,116.1,115.9,-0.2,-7.5,-5.5,1,2,,,24

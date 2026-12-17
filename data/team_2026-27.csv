@@ -765,3 +765,29 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,SAS,San Antonio Spurs,espn401910115,2026-12-15,SAS @ CLE,,240,41,90,,,,,23,31,,10,,,,,,8,,117,,,Regular Season
 ,,POR,Portland Trail Blazers,espn401910116,2026-12-15,POR vs. DEN,,240,35,83,,,,,28,34,,15,,,,,,18,,111,,,Regular Season
 ,,DEN,Denver Nuggets,espn401910116,2026-12-15,DEN @ POR,,240,38,75,,,,,35,42,,6,,,,,,16,,120,,,Regular Season
+,,BOS,Boston Celtics,espn401910117,2026-12-16,BOS vs. WAS,,240,37,79,,,,,33,40,,14,,,,,,21,,119,,,Regular Season
+,,WAS,Washington Wizards,espn401910117,2026-12-16,WAS @ BOS,,240,44,98,,,,,19,24,,16,,,,,,17,,114,,,Regular Season
+,,CHA,Charlotte Hornets,espn401910118,2026-12-16,CHA vs. LAC,,240,39,85,,,,,16,19,,16,,,,,,15,,109,,,Regular Season
+,,LAC,LA Clippers,espn401910118,2026-12-16,LAC @ CHA,,240,30,86,,,,,14,21,,11,,,,,,11,,86,,,Regular Season
+,,DET,Detroit Pistons,espn401910119,2026-12-16,DET vs. PHX,,240,37,85,,,,,18,23,,14,,,,,,17,,108,,,Regular Season
+,,PHX,Phoenix Suns,espn401910119,2026-12-16,PHX @ DET,,240,43,88,,,,,24,27,,14,,,,,,12,,120,,,Regular Season
+,,IND,Indiana Pacers,espn401910120,2026-12-16,IND vs. GSW,,240,49,79,,,,,13,16,,4,,,,,,20,,129,,,Regular Season
+,,GSW,Golden State Warriors,espn401910120,2026-12-16,GSW @ IND,,240,36,85,,,,,24,29,,12,,,,,,17,,106,,,Regular Season
+,,ORL,Orlando Magic,espn401910121,2026-12-16,ORL vs. CLE,,240,38,85,,,,,19,25,,13,,,,,,15,,112,,,Regular Season
+,,CLE,Cleveland Cavaliers,espn401910121,2026-12-16,CLE @ ORL,,240,45,87,,,,,21,25,,11,,,,,,13,,130,,,Regular Season
+,,BKN,Brooklyn Nets,espn401910122,2026-12-16,BKN vs. DAL,,240,40,87,,,,,18,18,,15,,,,,,18,,118,,,Regular Season
+,,DAL,Dallas Mavericks,espn401910122,2026-12-16,DAL @ BKN,,240,40,75,,,,,34,42,,10,,,,,,10,,124,,,Regular Season
+,,TOR,Toronto Raptors,espn401910123,2026-12-16,TOR vs. SAS,,240,33,82,,,,,20,29,,11,,,,,,16,,93,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910123,2026-12-16,SAS @ TOR,,240,41,91,,,,,14,15,,15,,,,,,15,,106,,,Regular Season
+,,CHI,Chicago Bulls,espn401910124,2026-12-16,CHI vs. UTA,,240,50,92,,,,,15,19,,10,,,,,,14,,131,,,Regular Season
+,,UTA,Utah Jazz,espn401910124,2026-12-16,UTA @ CHI,,240,36,90,,,,,12,22,,9,,,,,,17,,96,,,Regular Season
+,,MEM,Memphis Grizzlies,espn401910125,2026-12-16,MEM vs. MIA,,240,42,94,,,,,14,18,,13,,,,,,17,,113,,,Regular Season
+,,MIA,Miami Heat,espn401910125,2026-12-16,MIA @ MEM,,240,39,90,,,,,11,15,,10,,,,,,16,,106,,,Regular Season
+,,NOP,New Orleans Pelicans,espn401910126,2026-12-16,NOP vs. NYK,,240,38,80,,,,,25,31,,9,,,,,,14,,113,,,Regular Season
+,,NYK,New York Knicks,espn401910126,2026-12-16,NYK @ NOP,,240,39,81,,,,,21,28,,9,,,,,,15,,114,,,Regular Season
+,,OKC,Oklahoma City Thunder,espn401910127,2026-12-16,OKC vs. SAC,,240,43,92,,,,,19,27,,13,,,,,,13,,113,,,Regular Season
+,,SAC,Sacramento Kings,espn401910127,2026-12-16,SAC @ OKC,,240,38,88,,,,,14,17,,12,,,,,,19,,102,,,Regular Season
+,,HOU,Houston Rockets,espn401910128,2026-12-16,HOU vs. MIL,,240,45,85,,,,,22,32,,12,,,,,,17,,122,,,Regular Season
+,,MIL,Milwaukee Bucks,espn401910128,2026-12-16,MIL @ HOU,,240,36,92,,,,,23,27,,16,,,,,,18,,111,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401910129,2026-12-16,MIN vs. LAL,,240,46,93,,,,,11,18,,12,,,,,,13,,118,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401910129,2026-12-16,LAL @ MIN,,240,40,87,,,,,24,26,,10,,,,,,16,,121,,,Regular Season
