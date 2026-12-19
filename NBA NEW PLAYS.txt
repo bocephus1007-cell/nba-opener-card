@@ -17,3 +17,5 @@ NOP @ LAL LAL -6.5 (rest 0-3, tip 21:10 CT)
 GSW @ IND UNDER 234.5 (model 228.4, tip 18:10 CT)
 --- 12/16 11:23 PM CT
 DAL @ PHI PHI -7.5 (rest 0-2, tip 18:10 CT)
+--- 12/18 06:47 PM CT
+PHX @ MIL OVER 223.5 (model 230.0, tip 19:10 CT)

@@ -1,24 +1,19 @@
-NBA OPENER CARD - run Fri 12/18 05:17 PM CT | ratings thru 2026-12-17 | 12 games in next 40h
+NBA OPENER CARD - run Fri 12/18 06:47 PM CT | ratings thru 2026-12-17 | 6 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
-Ledger TOTAL: 6 graded | vs bet-at 1-5-0 | vs opener 1-5-0 | 0 pending
+Ledger TOTAL: 6 graded | vs bet-at 1-5-0 | vs opener 1-5-0 | 1 pending
 Ledger SIDE: 4 graded | vs bet-at 3-1-0 | vs opener 3-1-0 | 0 pending
 
 REST PLAYS: none
 
-TOTAL PLAYS: none at 6+ right now
+TOTAL PLAYS
+  12-18 19:10  PHX @ MIL    OVER   223.5  (model 230.0, edge +6.5; opener 228.5)
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-18 18:10  OKC @ CHA     213.4 /  211.5 /  213.5   +1.9  109.1-104.3   +4.8 /  +3.5  1-1  
-  12-18 18:10  GSW @ TOR     224.5 /  225.5 /  222.5   -1.0  111.3-113.3   -2.0 /  +3.0  1-1  
-  12-18 18:10  NYK @ WAS     220.1 /  219.5 /  219.5   +0.6  113.9-106.2   +7.6 /  +9.5  1-1  
-  12-18 18:40  UTA @ BOS     220.6 /  225.2 /  221.5   -4.6  103.1-117.5  -14.4 / -11.5  1-1  
-  12-18 18:40  ORL @ BKN     218.2 /  213.5 /  215.5   +4.7  110.9-107.3   +3.6 /  +3.5  1-1  
-  12-18 18:40  CLE @ DET     222.5 /  222.5 /  223.5   -0.0  107.9-114.5   -6.6 /  -1.2  1-1  
-  12-18 19:10  CHI @ SAS     223.6 /  224.5 /  225.5   -0.9  105.2-118.4  -13.2 / -12.5  1-1  
+  12-18 19:10  CHI @ SAS     223.6 /  225.0 /  225.5   -1.4  105.2-118.4  -13.2 / -12.5  1-1  
   12-18 19:10  HOU @ MEM     223.7 /  223.5 /  223.0   +0.2  112.4-111.3   +1.1 /  +5.0  1-1  
-  12-18 19:10  LAC @ MIA     226.8 /  230.5 /  227.5   -3.7  109.5-117.3   -7.8 / -10.5  1-1  
-  12-18 19:10  LAL @ MIN     226.1 /  225.5 /  225.0   +0.6  111.1-115.0   -3.9 /  -2.0  1-1  
-  12-18 19:10  PHX @ MIL     230.0 /  226.5 /  228.5   +3.5  117.7-112.3   +5.4 /  +6.5  1-1  
-  12-18 19:10  SAC @ NOP     227.7 /  231.5 /  232.0   -3.8  111.0-116.7   -5.7 /  -8.5  1-1  
+  12-18 19:10  LAC @ MIA     226.8 /  231.5 /  227.5   -4.7  109.5-117.3   -7.8 /  -9.5  1-1  
+  12-18 19:10  LAL @ MIN     226.1 /  226.0 /  225.0   +0.1  111.1-115.0   -3.9 /  -1.0  1-1  
+  12-18 19:10  PHX @ MIL     230.0 /  223.5 /  228.5   +6.5  117.7-112.3   +5.4 /  +7.5  1-1  
+  12-18 19:10  SAC @ NOP     227.7 /  232.5 /  232.0   -4.8  111.0-116.7   -5.7 /  -8.5  1-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
