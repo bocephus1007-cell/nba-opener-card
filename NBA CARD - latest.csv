@@ -1,3 +1,4 @@
 event_id,tip_ct,game,home,away,model_total,open_total,cur_total,edge_cur,edge_open,pick,model_home_tt,model_away_tt,model_spread,open_spread,cur_spread,rest_home,rest_away,b2b,rest_flag,games_min
+6fd275fee7cbf5509870e05b57267375,2026-12-19 17:10,POR @ CHA,CHA,POR,212.1,208.5,208.5,3.6,3.6,,104.0,108.0,4.0,5.5,5.5,2,1,,,25
 eb144fd68b70fe42e639abfb73c195cd,2026-12-19 18:10,ORL @ ATL,ATL,ORL,220.4,219.5,219.5,0.9,0.9,,112.0,108.4,-3.6,-4.5,-4.5,1,2,,,25
 eda6e3b9d9b1bbf5672382761b9196bf,2026-12-19 19:10,CHI @ DAL,DAL,CHI,229.8,227.5,227.5,2.3,2.3,,117.7,112.1,-5.6,-6.5,-6.5,1,2,,,26
