@@ -1,5 +1,5 @@
 event_id,tip_ct,game,home,away,model_total,open_total,cur_total,edge_cur,edge_open,pick,model_home_tt,model_away_tt,model_spread,open_spread,cur_spread,rest_home,rest_away,b2b,rest_flag,games_min
-6fd275fee7cbf5509870e05b57267375,2026-12-19 17:10,POR @ CHA,CHA,POR,213.0,208.5,213.0,-0.0,4.5,,104.9,108.1,3.2,5.5,3.5,0,1,CHA,,26
-eb144fd68b70fe42e639abfb73c195cd,2026-12-19 18:10,ORL @ ATL,ATL,ORL,219.2,219.5,216.0,3.2,-0.3,,111.4,107.9,-3.5,-4.5,-4.5,1,0,ORL,,26
-eda6e3b9d9b1bbf5672382761b9196bf,2026-12-19 19:10,CHI @ DAL,DAL,CHI,229.3,227.5,226.5,2.8,1.8,,117.0,112.3,-4.7,-6.5,-6.5,1,0,CHI,,26
-8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-19 20:10,LAL @ DEN,DEN,LAL,232.7,231.5,231.5,1.2,1.2,,115.1,117.6,2.4,-3.5,-7.0,1,0,LAL,,25
+6fd275fee7cbf5509870e05b57267375,2026-12-19 17:10,POR @ CHA,CHA,POR,213.0,208.5,213.5,-0.5,4.5,,104.9,108.1,3.2,5.5,4.0,0,1,CHA,,26
+eb144fd68b70fe42e639abfb73c195cd,2026-12-19 18:10,ORL @ ATL,ATL,ORL,219.2,219.5,216.5,2.7,-0.3,,111.4,107.9,-3.5,-4.5,-4.5,1,0,ORL,,26
+eda6e3b9d9b1bbf5672382761b9196bf,2026-12-19 19:10,CHI @ DAL,DAL,CHI,229.3,227.5,226.75,2.6,1.8,,117.0,112.3,-4.7,-6.5,-6.5,1,0,CHI,,26
+8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-19 20:10,LAL @ DEN,DEN,LAL,232.7,231.5,231.5,1.2,1.2,,115.1,117.6,2.4,-3.5,-7.5,1,0,LAL,,25
