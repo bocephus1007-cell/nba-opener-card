@@ -821,3 +821,11 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,SAC,Sacramento Kings,espn401910143,2026-12-18,SAC @ NOP,,240,47,91,,,,,18,27,,17,,,,,,13,,123,,,Regular Season
 ,,SAS,San Antonio Spurs,espn401910144,2026-12-18,SAS vs. CHI,,240,38,90,,,,,20,25,,13,,,,,,16,,107,,,Regular Season
 ,,CHI,Chicago Bulls,espn401910144,2026-12-18,CHI @ SAS,,240,41,79,,,,,15,22,,4,,,,,,16,,111,,,Regular Season
+,,CHA,Charlotte Hornets,espn401910145,2026-12-19,CHA vs. POR,,265,39,93,,,,,17,18,,8,,,,,,11,,108,,,Regular Season
+,,POR,Portland Trail Blazers,espn401910145,2026-12-19,POR @ CHA,,265,43,90,,,,,15,24,,20,,,,,,21,,119,,,Regular Season
+,,ATL,Atlanta Hawks,espn401910146,2026-12-19,ATL vs. ORL,,240,38,92,,,,,10,16,,12,,,,,,7,,99,,,Regular Season
+,,ORL,Orlando Magic,espn401910146,2026-12-19,ORL @ ATL,,240,33,87,,,,,13,17,,19,,,,,,15,,91,,,Regular Season
+,,DAL,Dallas Mavericks,espn401910147,2026-12-19,DAL vs. CHI,,240,49,91,,,,,22,28,,14,,,,,,15,,128,,,Regular Season
+,,CHI,Chicago Bulls,espn401910147,2026-12-19,CHI @ DAL,,240,36,82,,,,,23,27,,10,,,,,,16,,107,,,Regular Season
+,,DEN,Denver Nuggets,espn401910148,2026-12-19,DEN vs. LAL,,240,38,83,,,,,18,24,,10,,,,,,15,,106,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401910148,2026-12-19,LAL @ DEN,,240,37,78,,,,,28,35,,8,,,,,,16,,114,,,Regular Season
