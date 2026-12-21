@@ -1,23 +1,23 @@
-NBA OPENER CARD - run Mon 12/21 08:39 AM CT | ratings thru 2026-12-20 | 10 games in next 40h
+NBA OPENER CARD - run Mon 12/21 10:22 AM CT | ratings thru 2026-12-20 | 10 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 7 graded | vs bet-at 2-5-0 | vs opener 2-5-0 | 0 pending
 Ledger SIDE: 4 graded | vs bet-at 3-1-0 | vs opener 3-1-0 | 1 pending
 
 REST PLAYS (home spread)
-  12-21 19:10  PHX @ MIN    MIN -9.5  (opener -8.5; rest away 0 / home 2; model -6.6)
+  12-21 19:10  PHX @ MIN    MIN -8.5  (opener -8.5; rest away 0 / home 2; model -6.6)
 
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-21 18:10  PHI @ CHA     214.0 /  214.5 /  211.5   -0.5  107.0-107.0   +0.1 /  +1.5  3-1  REST+2 AWAY
+  12-21 18:10  PHI @ CHA     214.0 /  215.0 /  211.5   -1.0  107.0-107.0   +0.1 /  +1.5  3-1  REST+2 AWAY
   12-21 18:10  NYK @ CLE     222.7 /  219.5 /  219.5   +3.2  112.9-109.9   +3.0 /  -1.5  2-0  REST+2 AWAY b2b:CLE
-  12-21 18:10  SAC @ ORL     215.7 /  215.5 /  218.5   +0.2  102.8-112.9  -10.1 / -11.5  0-1  b2b:SAC
+  12-21 18:10  SAC @ ORL     215.7 /  216.0 /  218.5   -0.3  102.8-112.9  -10.1 / -11.5  0-1  b2b:SAC
   12-21 18:40  POR @ BKN     218.6 /  219.5 /  223.5   -0.9  112.4-106.3   +6.1 /  +7.2  1-0  b2b:BKN
-  12-21 18:40  CHI @ MIA     235.0 /  234.8 /  235.5   +0.3  114.0-121.0   -7.0 /  -7.5  1-0  b2b:MIA
+  12-21 18:40  CHI @ MIA     235.0 /  234.2 /  235.5   +0.8  114.0-121.0   -7.0 /  -7.5  1-0  b2b:MIA
   12-21 19:10  MEM @ NOP     226.4 /  226.2 /  228.5   +0.1  116.7-109.7   +7.0 /  +4.5  0-0  b2b:MEM,NOP
-  12-21 19:10  MIL @ SAS     222.8 /  223.2 /  226.5   -0.4  102.7-120.1  -17.4 / -15.2  0-0  b2b:MIL,SAS
-  12-21 19:10  PHX @ MIN     224.9 /  221.5 /  222.5   +3.4  109.1-115.7   -6.6 /  -9.5  0-2  REST+2 HOME b2b:PHX
+  12-21 19:10  MIL @ SAS     222.8 /  223.5 /  226.5   -0.7  102.7-120.1  -17.4 / -15.5  0-0  b2b:MIL,SAS
+  12-21 19:10  PHX @ MIN     224.9 /  221.5 /  222.5   +3.4  109.1-115.7   -6.6 /  -8.5  0-2  REST+2 HOME b2b:PHX
   12-21 21:10  IND @ LAL     229.1 /  229.5 /  228.2   -0.4  111.2-117.8   -6.6 /  -9.5  0-1  b2b:IND
-  12-21 21:40  DEN @ LAC     228.5 /  231.0 /  228.8   -2.5  115.6-112.9   +2.6 /  +9.5  1-0  b2b:LAC
+  12-21 21:40  DEN @ LAC     228.5 /  230.5 /  228.8   -2.0  115.6-112.9   +2.6 /  +9.5  1-0  b2b:LAC
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
