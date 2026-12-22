@@ -849,3 +849,21 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,GSW,Golden State Warriors,espn401910157,2026-12-20,GSW @ MIL,,240,41,87,,,,,21,27,,12,,,,,,15,,116,,,Regular Season
 ,,LAC,LA Clippers,espn401910158,2026-12-20,LAC vs. IND,,240,47,96,,,,,13,17,,12,,,,,,9,,124,,,Regular Season
 ,,IND,Indiana Pacers,espn401910158,2026-12-20,IND @ LAC,,240,49,95,,,,,19,25,,15,,,,,,8,,132,,,Regular Season
+,,CHA,Charlotte Hornets,espn401910159,2026-12-21,CHA vs. PHI,,240,41,81,,,,,10,17,,14,,,,,,22,,107,,,Regular Season
+,,PHI,Philadelphia 76ers,espn401910159,2026-12-21,PHI @ CHA,,240,34,76,,,,,17,26,,6,,,,,,9,,96,,,Regular Season
+,,CLE,Cleveland Cavaliers,espn401910160,2026-12-21,CLE vs. NYK,,240,37,84,,,,,13,15,,9,,,,,,13,,107,,,Regular Season
+,,NYK,New York Knicks,espn401910160,2026-12-21,NYK @ CLE,,240,35,86,,,,,12,15,,12,,,,,,14,,100,,,Regular Season
+,,ORL,Orlando Magic,espn401910161,2026-12-21,ORL vs. SAC,,240,44,81,,,,,30,39,,6,,,,,,12,,136,,,Regular Season
+,,SAC,Sacramento Kings,espn401910161,2026-12-21,SAC @ ORL,,240,38,90,,,,,19,28,,12,,,,,,16,,103,,,Regular Season
+,,BKN,Brooklyn Nets,espn401910162,2026-12-21,BKN vs. POR,,240,33,79,,,,,29,32,,9,,,,,,20,,112,,,Regular Season
+,,POR,Portland Trail Blazers,espn401910162,2026-12-21,POR @ BKN,,240,36,94,,,,,13,25,,12,,,,,,11,,95,,,Regular Season
+,,MIA,Miami Heat,espn401910163,2026-12-21,MIA vs. CHI,,240,44,85,,,,,26,39,,8,,,,,,14,,128,,,Regular Season
+,,CHI,Chicago Bulls,espn401910163,2026-12-21,CHI @ MIA,,240,45,98,,,,,19,26,,14,,,,,,14,,122,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401910164,2026-12-21,MIN vs. PHX,,240,41,85,,,,,21,30,,11,,,,,,12,,113,,,Regular Season
+,,PHX,Phoenix Suns,espn401910164,2026-12-21,PHX @ MIN,,240,38,86,,,,,33,36,,10,,,,,,10,,119,,,Regular Season
+,,NOP,New Orleans Pelicans,espn401910165,2026-12-21,NOP vs. MEM,,240,34,91,,,,,12,16,,11,,,,,,19,,90,,,Regular Season
+,,MEM,Memphis Grizzlies,espn401910165,2026-12-21,MEM @ NOP,,240,37,84,,,,,14,19,,14,,,,,,24,,102,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910166,2026-12-21,SAS vs. MIL,,240,43,90,,,,,16,19,,14,,,,,,16,,118,,,Regular Season
+,,MIL,Milwaukee Bucks,espn401910166,2026-12-21,MIL @ SAS,,240,38,89,,,,,15,19,,12,,,,,,14,,103,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401910167,2026-12-21,LAL vs. IND,,240,41,85,,,,,16,24,,14,,,,,,16,,109,,,Regular Season
+,,IND,Indiana Pacers,espn401910167,2026-12-21,IND @ LAL,,240,38,85,,,,,17,23,,9,,,,,,12,,108,,,Regular Season
