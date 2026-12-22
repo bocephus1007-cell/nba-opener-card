@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Tue 12/22 04:27 PM CT | ratings thru 2026-12-21 | 6 games in next 40h
+NBA OPENER CARD - run Tue 12/22 05:47 PM CT | ratings thru 2026-12-21 | 9 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 7 graded | vs bet-at 2-5-0 | vs opener 2-5-0 | 0 pending
 Ledger SIDE: 5 graded | vs bet-at 3-2-0 | vs opener 3-2-0 | 0 pending
@@ -8,11 +8,14 @@ REST PLAYS: none
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-22 18:10  TOR @ WAS     223.9 /  221.5 /  220.5   +2.4  114.4-109.5   +4.9 /  -1.0  1-1  
-  12-22 19:10  DET @ OKC     218.6 /  218.5 /  217.5   +0.1  109.0-109.6   -0.7 /  -1.2  1-1  
-  12-22 21:40  DAL @ GSW     226.8 /  221.5 /  225.5   +5.3  113.4-113.4   +0.0 /  +2.5  2-1  
-  12-23 18:10  CHA @ ORL     207.9 /  206.5 /  206.5   +1.4  101.6-106.2   -4.6 /  -2.5  1-1  
-  12-23 18:40  SAS @ BKN     214.6 /  218.5 /  218.5   -3.9  112.5-102.2  +10.3 / +11.5  1-1  
-  12-23 18:40  HOU @ PHI     222.9 /  225.5 /  225.5   -2.6  115.2-107.7   +7.4 /  +5.5  2-1  
+  12-22 18:10  TOR @ WAS     223.9 /  221.5 /  220.5   +2.4  114.4-109.5   +4.9 /  +1.5  1-1  
+  12-22 19:10  DET @ OKC     218.6 /  217.5 /  217.5   +1.1  109.0-109.6   -0.7 /  -1.0  1-1  
+  12-22 21:40  DAL @ GSW     226.8 /  221.5 /  225.5   +5.3  113.4-113.4   +0.0 /  +3.0  2-1  
+  12-23 18:10  CHA @ ORL     207.9 /  206.5 /  206.5   +1.4  101.6-106.2   -4.6 /  -3.0  1-1  
+  12-23 18:40  POR @ BOS     217.0 /  218.5 /  218.5   -1.5  104.5-112.5   -7.9 /  -9.5  1-2  
+  12-23 18:40  SAS @ BKN     214.6 /  216.5 /  218.5   -1.9  112.5-102.2  +10.3 / +11.5  1-1  
+  12-23 18:40  HOU @ PHI     222.9 /  224.5 /  225.5   -1.6  115.2-107.7   +7.4 /  +5.5  2-1  
+  12-23 20:10  IND @ PHX     226.4 /  225.5 /  225.5   +0.9  112.1-114.3   -2.3 /  -2.5  1-1  
+  12-23 21:10  DEN @ LAL     230.2 /  235.5 /  235.5   -5.3  112.9-117.2   -4.3 /  -4.5  1-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
