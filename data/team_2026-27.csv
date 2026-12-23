@@ -873,3 +873,5 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,TOR,Toronto Raptors,espn401910169,2026-12-22,TOR @ WAS,,240,34,92,,,,,23,24,,15,,,,,,12,,102,,,Regular Season
 ,,OKC,Oklahoma City Thunder,espn401910170,2026-12-22,OKC vs. DET,,240,44,80,,,,,18,21,,14,,,,,,20,,117,,,Regular Season
 ,,DET,Detroit Pistons,espn401910170,2026-12-22,DET @ OKC,,240,46,85,,,,,15,16,,13,,,,,,14,,127,,,Regular Season
+,,GSW,Golden State Warriors,espn401910171,2026-12-22,GSW vs. DAL,,240,45,100,,,,,13,16,,18,,,,,,10,,118,,,Regular Season
+,,DAL,Dallas Mavericks,espn401910171,2026-12-22,DAL @ GSW,,240,47,87,,,,,16,22,,16,,,,,,16,,128,,,Regular Season
