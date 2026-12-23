@@ -18,14 +18,22 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install numpy pandas
       - name: Run card
+        id: card
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NBA_BOX_SOURCE: espn
           NBA_MIN_GAP_MIN: '50'
         run: python code/nba_card.py
+      - name: Data check (phone alert if the run failed or stored data is behind)
+        if: always()
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          CARD_OUTCOME: ${{ steps.card.outcome }}
+        run: python3 code/data_check.py
       - name: Save openers, ledger, card
         run: |
           git config user.name "nba-card-bot"; git config user.email "actions@users.noreply.github.com"
           for f in data "NBA CARD - latest.txt" "NBA CARD - latest.csv" "NBA NEW PLAYS.txt"; do [ -e "$f" ] && git add -A "$f"; done
-          git diff --cached --quiet || (git commit -m "card run $(date -u +%F_%H%M)" && git push)
+          git diff --cached --quiet || (git commit -m "card run $(date -u +%F_%H%M)" && git pull --rebase -X theirs -q && git push)
