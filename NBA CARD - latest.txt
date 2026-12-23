@@ -1,28 +1,28 @@
-NBA OPENER CARD - run Wed 12/23 08:39 AM CT | ratings thru 2026-12-22 | 15 games in next 40h
+NBA OPENER CARD - run Wed 12/23 10:24 AM CT | ratings thru 2026-12-22 | 15 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 7 graded | vs bet-at 2-5-0 | vs opener 2-5-0 | 0 pending
 Ledger SIDE: 5 graded | vs bet-at 3-2-0 | vs opener 3-2-0 | 1 pending
 
 REST PLAYS (home spread)
-  12-23 18:10  DET @ ATL    ATL -2.2  (opener -1.5; rest away 0 / home 2; model +0.6)
+  12-23 18:10  DET @ ATL    ATL -2.5  (opener -1.5; rest away 0 / home 2; model +0.6)
 
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-23 18:10  DET @ ATL     219.7 /  219.5 /  217.5   +0.2  110.1-109.5   +0.6 /  -2.2  0-2  REST+2 HOME b2b:DET
-  12-23 18:10  CHA @ ORL     208.1 /  207.0 /  206.5   +1.1  101.8-106.3   -4.6 /  -3.5  1-1  
+  12-23 18:10  DET @ ATL     219.7 /  219.5 /  217.5   +0.2  110.1-109.5   +0.6 /  -2.5  0-2  REST+2 HOME b2b:DET
+  12-23 18:10  CHA @ ORL     208.1 /  206.5 /  206.5   +1.6  101.8-106.3   -4.6 /  -3.5  1-1  
   12-23 18:10  CLE @ WAS     229.5 /  227.5 /  226.5   +2.0  116.1-113.4   +2.7 /  +7.5  1-0  b2b:WAS
   12-23 18:40  POR @ BOS     216.9 /  216.5 /  218.5   +0.4  104.5-112.5   -8.0 / -10.0  1-2  
   12-23 18:40  SAS @ BKN     214.6 /  215.5 /  218.5   -0.9  112.5-102.1  +10.3 / +11.5  1-1  
-  12-23 18:40  CHI @ MIA     236.9 /  237.5 /  236.5   -0.6  115.1-121.8   -6.7 /  -8.8  1-1  
-  12-23 18:40  HOU @ PHI     222.8 /  224.0 /  225.5   -1.2  115.1-107.7   +7.4 /  +5.5  2-1  
-  12-23 18:40  UTA @ NYK     223.8 /  224.5 /  222.2   -0.7  107.6-116.2   -8.6 /  -6.5  2-1  
-  12-23 19:10  TOR @ MEM     218.7 /  217.0 /  217.2   +1.7  107.5-111.2   -3.7 /  -6.8  0-1  b2b:TOR
+  12-23 18:40  CHI @ MIA     236.9 /  237.5 /  236.5   -0.6  115.1-121.8   -6.7 /  -9.0  1-1  
+  12-23 18:40  HOU @ PHI     222.8 /  223.5 /  225.5   -0.7  115.1-107.7   +7.4 /  +5.5  2-1  
+  12-23 18:40  UTA @ NYK     223.8 /  223.8 /  222.2   +0.1  107.6-116.2   -8.6 /  -6.5  2-1  
+  12-23 19:10  TOR @ MEM     218.7 /  217.0 /  217.2   +1.7  107.5-111.2   -3.7 /  -7.0  0-1  b2b:TOR
   12-23 19:10  MIN @ MIL     231.4 /  228.5 /  229.5   +2.9  121.3-110.1  +11.2 / +10.5  1-1  
-  12-23 19:10  OKC @ NOP     227.8 /  227.5 /  225.5   +0.3  117.6-110.2   +7.4 /  -1.5  0-1  b2b:OKC
-  12-23 20:10  IND @ PHX     226.2 /  225.0 /  225.5   +1.2  112.0-114.2   -2.2 /  -3.0  1-1  
-  12-23 21:10  DAL @ SAC     227.8 /  227.5 /  225.5   +0.3  118.9-108.9  +10.0 /  +6.5  0-1  b2b:DAL
-  12-23 21:10  DEN @ LAL     230.1 /  233.0 /  235.5   -2.9  112.9-117.2   -4.2 /  -4.5  1-1  
-  12-23 21:40  GSW @ LAC     223.9 /  227.0 /  225.5   -3.1  113.6-110.2   +3.4 /  +5.0  0-1  b2b:GSW
+  12-23 19:10  OKC @ NOP     227.8 /  227.5 /  225.5   +0.3  117.6-110.2   +7.4 /  -1.2  0-1  b2b:OKC
+  12-23 20:10  IND @ PHX     226.2 /  225.0 /  225.5   +1.2  112.0-114.2   -2.2 /  -2.5  1-1  
+  12-23 21:10  DAL @ SAC     227.8 /  227.5 /  225.5   +0.3  118.9-108.9  +10.0 /  +7.5  0-1  b2b:DAL
+  12-23 21:10  DEN @ LAL     230.1 /  232.5 /  235.5   -2.4  112.9-117.2   -4.2 /  -4.0  1-1  
+  12-23 21:40  GSW @ LAC     223.9 /  227.8 /  225.5   -3.9  113.6-110.2   +3.4 /  +4.5  0-1  b2b:GSW
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
