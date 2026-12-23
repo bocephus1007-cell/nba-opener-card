@@ -21,3 +21,5 @@ DAL @ PHI PHI -7.5 (rest 0-2, tip 18:10 CT)
 PHX @ MIL OVER 223.5 (model 230.0, tip 19:10 CT)
 --- 12/20 11:42 PM CT
 PHX @ MIN MIN -9.5 (rest 0-2, tip 19:10 CT)
+--- 12/22 11:45 PM CT
+DET @ ATL ATL -1.5 (rest 0-2, tip 18:10 CT)
