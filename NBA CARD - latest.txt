@@ -1,14 +1,14 @@
-NBA OPENER CARD - run Wed 12/23 10:48 PM CT | ratings thru 2026-12-22 | 2 games in next 40h
+NBA OPENER CARD - run Wed 12/23 11:46 PM CT | ratings thru 2026-12-23 | 2 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 7 graded | vs bet-at 2-5-0 | vs opener 2-5-0 | 1 pending
-Ledger SIDE: 5 graded | vs bet-at 3-2-0 | vs opener 3-2-0 | 1 pending
+Ledger SIDE: 6 graded | vs bet-at 4-2-0 | vs opener 4-2-0 | 0 pending
 
 REST PLAYS: none
 
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-25 11:00  SAS @ NYK     210.1 /  214.5 /  216.5   -4.4  106.8-103.2   +3.6 /  +3.5  3-3  
-  12-25 13:30  MIA @ BOS     227.3 /  227.5 /  225.5   -0.2  109.9-117.4   -7.5 /  -6.5  3-4  
+  12-25 11:00  SAS @ NYK     209.4 /  214.5 /  216.5   -5.1  106.9-102.5   +4.4 /  +3.5  1-1  
+  12-25 13:30  MIA @ BOS     226.4 /  228.5 /  225.5   -2.1  109.2-117.3   -8.1 /  -6.5  1-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
