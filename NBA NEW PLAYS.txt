@@ -23,3 +23,5 @@ PHX @ MIL OVER 223.5 (model 230.0, tip 19:10 CT)
 PHX @ MIN MIN -9.5 (rest 0-2, tip 19:10 CT)
 --- 12/22 11:45 PM CT
 DET @ ATL ATL -1.5 (rest 0-2, tip 18:10 CT)
+--- 12/23 09:45 PM CT
+GSW @ LAC UNDER 231.5 (model 223.9, tip 21:41 CT)

@@ -1,16 +1,16 @@
-NBA OPENER CARD - run Wed 12/23 08:48 PM CT | ratings thru 2026-12-22 | 4 games in next 40h
+NBA OPENER CARD - run Wed 12/23 09:45 PM CT | ratings thru 2026-12-22 | 3 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
-Ledger TOTAL: 7 graded | vs bet-at 2-5-0 | vs opener 2-5-0 | 0 pending
+Ledger TOTAL: 7 graded | vs bet-at 2-5-0 | vs opener 2-5-0 | 1 pending
 Ledger SIDE: 5 graded | vs bet-at 3-2-0 | vs opener 3-2-0 | 1 pending
 
 REST PLAYS: none
 
-TOTAL PLAYS: none at 6+ right now
+TOTAL PLAYS
+  12-23 21:41  GSW @ LAC    UNDER  231.5  (model 223.9, edge -7.6; opener 225.5)  [b2b: GSW]
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-23 21:10  DAL @ SAC     227.8 /  227.5 /  225.5   +0.3  118.9-108.9  +10.0 /  +7.5  0-1  b2b:DAL
-  12-23 21:10  DEN @ LAL     230.1 /  232.5 /  235.5   -2.4  112.9-117.2   -4.2 /  -3.5  1-1  
-  12-23 21:40  GSW @ LAC     223.9 /  228.5 /  225.5   -4.6  113.6-110.2   +3.4 /  +5.5  0-1  b2b:GSW
+  12-23 21:41  GSW @ LAC     223.9 /  231.5 /  225.5   -7.6  113.6-110.2   +3.4 /  +7.5  0-1  b2b:GSW
   12-25 11:00  SAS @ NYK     210.1 /  214.5 /  216.5   -4.4  106.8-103.2   +3.6 /  +3.5  3-3  
+  12-25 13:30  MIA @ BOS     227.3 /  227.5 /  225.5   -0.2  109.9-117.4   -7.5 /  -6.5  3-4  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
