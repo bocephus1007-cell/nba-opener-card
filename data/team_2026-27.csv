@@ -903,3 +903,5 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,DEN,Denver Nuggets,espn401910184,2026-12-23,DEN @ LAL,,240,48,93,,,,,14,18,,8,,,,,,11,,132,,,Regular Season
 ,,SAC,Sacramento Kings,espn401910185,2026-12-23,SAC vs. DAL,,240,42,84,,,,,15,16,,7,,,,,,17,,111,,,Regular Season
 ,,DAL,Dallas Mavericks,espn401910185,2026-12-23,DAL @ SAC,,240,40,76,,,,,28,38,,14,,,,,,20,,117,,,Regular Season
+,,LAC,LA Clippers,espn401910186,2026-12-23,LAC vs. GSW,,240,39,87,,,,,18,21,,10,,,,,,15,,114,,,Regular Season
+,,GSW,Golden State Warriors,espn401910186,2026-12-23,GSW @ LAC,,240,36,94,,,,,23,24,,16,,,,,,13,,109,,,Regular Season
