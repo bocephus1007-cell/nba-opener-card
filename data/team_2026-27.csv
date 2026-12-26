@@ -913,3 +913,5 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,PHI,Philadelphia 76ers,espn401909099,2026-12-25,PHI @ LAL,,240,46,91,,,,,23,28,,14,,,,,,12,,126,,,Regular Season
 ,,MIN,Minnesota Timberwolves,espn401909100,2026-12-25,MIN vs. OKC,,240,39,88,,,,,14,18,,14,,,,,,18,,107,,,Regular Season
 ,,OKC,Oklahoma City Thunder,espn401909100,2026-12-25,OKC @ MIN,,240,42,89,,,,,19,21,,12,,,,,,15,,114,,,Regular Season
+,,GSW,Golden State Warriors,espn401909101,2026-12-25,GSW vs. DEN,,240,39,87,,,,,18,24,,16,,,,,,20,,108,,,Regular Season
+,,DEN,Denver Nuggets,espn401909101,2026-12-25,DEN @ GSW,,240,44,90,,,,,18,24,,19,,,,,,15,,116,,,Regular Season
