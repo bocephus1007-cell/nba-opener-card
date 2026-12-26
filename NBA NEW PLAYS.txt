@@ -25,3 +25,5 @@ PHX @ MIN MIN -9.5 (rest 0-2, tip 19:10 CT)
 DET @ ATL ATL -1.5 (rest 0-2, tip 18:10 CT)
 --- 12/23 09:45 PM CT
 GSW @ LAC UNDER 231.5 (model 223.9, tip 21:41 CT)
+--- 12/26 04:19 PM CT
+OKC @ HOU HOU -7.5 (rest 1-3, tip 14:40 CT)
