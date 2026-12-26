@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Fri 12/25 10:41 PM CT | ratings thru 2026-12-23 | 8 games in next 40h
+NBA OPENER CARD - run Fri 12/25 11:37 PM CT | ratings thru 2026-12-25 | 8 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 8 graded | vs bet-at 3-5-0 | vs opener 3-5-0 | 0 pending
 Ledger SIDE: 6 graded | vs bet-at 4-2-0 | vs opener 4-2-0 | 0 pending
@@ -8,13 +8,13 @@ REST PLAYS: none
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-26 12:10  POR @ WAS     220.8 /  223.5 /  223.2   -2.7  113.7-107.1   +6.6 /  +5.5  2-2  
-  12-26 14:40  CHA @ ATL     217.3 /  214.5 /  214.8   +2.8  105.7-111.6   -5.9 /  -5.5  2-2  
-  12-26 16:10  IND @ UTA     234.1 /  233.0 /  233.2   +1.1  118.8-115.3   +3.5 /  +3.0  2-2  
-  12-26 17:10  NOP @ BKN     219.8 /  225.5 /  225.5   -5.7  108.3-111.6   -3.3 /  -2.5  2-2  
-  12-26 18:10  TOR @ ORL     218.4 /  215.5 /  216.0   +2.9  108.1-110.3   -2.2 /  -3.5  2-2  
-  12-26 19:10  DET @ CHI     226.8 /  227.5 /  227.5   -0.7  115.2-111.6   +3.5 /  +3.5  2-2  
-  12-26 19:10  PHX @ DAL     224.0 /  222.5 /  222.5   +1.5  110.3-113.7   -3.5 /  -3.5  2-2  
-  12-26 21:40  MEM @ LAC     220.6 /  220.5 /  220.5   +0.1  113.9-106.6   +7.3 /  +8.5  2-2  
+  12-26 12:10  POR @ WAS     221.0 /  223.2 /  223.2   -2.3  113.7-107.2   +6.5 /  +5.5  2-2  
+  12-26 14:40  CHA @ ATL     217.3 /  215.5 /  214.8   +1.8  105.7-111.6   -5.9 /  -5.5  2-2  
+  12-26 16:10  IND @ UTA     234.2 /  233.0 /  233.2   +1.2  118.9-115.3   +3.6 /  +3.0  2-2  
+  12-26 17:10  NOP @ BKN     219.9 /  225.5 /  225.5   -5.6  108.2-111.7   -3.5 /  -2.5  2-2  
+  12-26 18:10  TOR @ ORL     218.4 /  215.5 /  216.0   +2.9  108.0-110.4   -2.3 /  -3.5  2-2  
+  12-26 19:10  DET @ CHI     227.0 /  227.5 /  227.5   -0.5  115.3-111.7   +3.6 /  +3.5  2-2  
+  12-26 19:10  PHX @ DAL     224.0 /  221.8 /  222.5   +2.2  110.2-113.8   -3.6 /  -3.5  2-2  
+  12-26 21:40  MEM @ LAC     220.6 /  220.5 /  220.5   +0.1  114.0-106.6   +7.4 /  +8.5  2-2  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.

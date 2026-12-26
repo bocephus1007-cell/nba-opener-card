@@ -905,3 +905,11 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,DAL,Dallas Mavericks,espn401910185,2026-12-23,DAL @ SAC,,240,40,76,,,,,28,38,,14,,,,,,20,,117,,,Regular Season
 ,,LAC,LA Clippers,espn401910186,2026-12-23,LAC vs. GSW,,240,39,87,,,,,18,21,,10,,,,,,15,,114,,,Regular Season
 ,,GSW,Golden State Warriors,espn401910186,2026-12-23,GSW @ LAC,,240,36,94,,,,,23,24,,16,,,,,,13,,109,,,Regular Season
+,,NYK,New York Knicks,espn401909097,2026-12-25,NYK vs. SAS,,240,36,85,,,,,13,17,,11,,,,,,15,,91,,,Regular Season
+,,SAS,San Antonio Spurs,espn401909097,2026-12-25,SAS @ NYK,,240,28,83,,,,,26,33,,12,,,,,,14,,93,,,Regular Season
+,,BOS,Boston Celtics,espn401909098,2026-12-25,BOS vs. MIA,,240,49,94,,,,,12,17,,14,,,,,,16,,131,,,Regular Season
+,,MIA,Miami Heat,espn401909098,2026-12-25,MIA @ BOS,,240,28,82,,,,,16,22,,9,,,,,,19,,85,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401909099,2026-12-25,LAL vs. PHI,,240,36,87,,,,,20,30,,21,,,,,,19,,104,,,Regular Season
+,,PHI,Philadelphia 76ers,espn401909099,2026-12-25,PHI @ LAL,,240,46,91,,,,,23,28,,14,,,,,,12,,126,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401909100,2026-12-25,MIN vs. OKC,,240,39,88,,,,,14,18,,14,,,,,,18,,107,,,Regular Season
+,,OKC,Oklahoma City Thunder,espn401909100,2026-12-25,OKC @ MIN,,240,42,89,,,,,19,21,,12,,,,,,15,,114,,,Regular Season
