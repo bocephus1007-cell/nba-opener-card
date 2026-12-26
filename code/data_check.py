@@ -5,6 +5,8 @@ It asks ESPN which NBA games finished on each of the last few days and checks th
 (the box scores the ratings are built from) has both teams of every one, with the same final score.
 If games are missing or a score differs, or the card run itself failed, it sends a phone alert through ntfy,
 at most one per 10 hours while the problem lasts. It only reads: it never changes data.
+A game counts only once it tipped at least 6 hours ago, and data alerts go out 7 AM - 10 PM CT only. (12/26/2026:
+a delayed run at 12:17 AM CT skipped its update and alerted on a game that had ended minutes earlier.)
 Uses the standard library only, so it still runs when the card step or the pip install failed.
 """
 import os, csv, json, time, urllib.request, datetime as dt
@@ -14,6 +16,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.environ.get('NBA_DA
 SPORT, SEASON = 'NBA', '2026-27'
 DAYS = 3             # look back this many days before today (ET)
 QUIET_H = 10         # hours between repeat alerts
+SETTLE_H = 6         # a game is checked once it tipped this long ago, so the card has had a run to store it
+ALERT_HOURS = range(7, 22)   # CT hours when a stale-data alert may be sent (a failed run alerts at any hour)
 ET, CT = ZoneInfo('America/New_York'), ZoneInfo('America/Chicago')
 FIX = {'GS': 'GSW', 'NO': 'NOP', 'NY': 'NYK', 'SA': 'SAS', 'UTAH': 'UTA', 'WSH': 'WAS'}   # ESPN -> NBA.com (same as espn_update.py)
 UA = {'User-Agent': 'Mozilla/5.0'}
@@ -37,6 +41,7 @@ def check():
     pts = {(r['GAME_DATE'], r['TEAM_ABBREVIATION']): int(float(r['PTS'])) for r in rows}
     teams = {r['TEAM_ABBREVIATION'] for r in rows}
     today, problems, status = dt.datetime.now(ET).date(), [], [f"team file: {len(rows) // 2} games, newest {max(r['GAME_DATE'] for r in rows)}"]
+    settled = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=SETTLE_H)
     for k in range(DAYS, 0, -1):
         d = today - dt.timedelta(days=k)
         sb = get(f'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d:%Y%m%d}')
@@ -48,7 +53,10 @@ def check():
             sides = [(FIX.get(c['team']['abbreviation'], c['team']['abbreviation']), int(c['score'])) for c in comp]
             if not all(t in teams for t, _ in sides):
                 continue                                  # All-Star and other exhibition teams
-            day = dt.datetime.fromisoformat(e['date'].replace('Z', '+00:00')).astimezone(ET).strftime('%Y-%m-%d')
+            tip = dt.datetime.fromisoformat(e['date'].replace('Z', '+00:00'))
+            if tip > settled:
+                continue                                  # ended too recently: the next card run stores it
+            day = tip.astimezone(ET).strftime('%Y-%m-%d')
             fin += 1
             if any(pts.get((day, t)) != s for t, s in sides):
                 bad.append(e.get('shortName', '?'))
@@ -94,10 +102,10 @@ def main():
         print('\n'.join(status))
         if problems:
             print('DATA BEHIND:\n  ' + '\n  '.join(problems))
-            if dt.datetime.now(CT).hour < 23:
+            if dt.datetime.now(CT).hour in ALERT_HOURS:
                 alert += [f'{SPORT} data is behind:'] + problems
             else:
-                print('After 11 PM CT a game can go final between the card step and this check: no alert, the next run re-checks.')
+                print('Outside 7 AM - 10 PM CT: no alert now, the next run re-checks.')
         else:
             print(f'DATA OK: every finished game of the last {DAYS} days is in the team file.')
     except Exception as e:
