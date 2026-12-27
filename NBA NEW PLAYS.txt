@@ -36,3 +36,5 @@ MEM @ LAC UNDER 227 (model 220.8, tip 21:40 CT)
 --- 12/26 11:39 PM CT
 WAS @ CLE CLE -11.5 (rest 0-3, tip 17:10 CT)
 UTA @ SAC SAC +2.5 (rest 0-3, tip 17:10 CT)
+--- 12/27 11:19 AM CT
+CHA @ MIA OVER 217.5 (model 223.9, tip 17:10 CT)
