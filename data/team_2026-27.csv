@@ -929,3 +929,5 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,DET,Detroit Pistons,espn401910192,2026-12-26,DET @ CHI,,240,42,87,,,,,18,25,,6,,,,,,7,,115,,,Regular Season
 ,,DAL,Dallas Mavericks,espn401910193,2026-12-26,DAL vs. PHX,,240,40,71,,,,,27,31,,10,,,,,,18,,117,,,Regular Season
 ,,PHX,Phoenix Suns,espn401910193,2026-12-26,PHX @ DAL,,240,42,86,,,,,10,16,,14,,,,,,11,,109,,,Regular Season
+,,LAC,LA Clippers,espn401910194,2026-12-26,LAC vs. MEM,,240,31,80,,,,,31,41,,16,,,,,,18,,100,,,Regular Season
+,,MEM,Memphis Grizzlies,espn401910194,2026-12-26,MEM @ LAC,,240,45,90,,,,,23,29,,6,,,,,,10,,122,,,Regular Season

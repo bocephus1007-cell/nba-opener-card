@@ -1,29 +1,27 @@
-NBA OPENER CARD - run Sat 12/26 11:39 PM CT | ratings thru 2026-12-26 | 12 games in next 40h
+NBA OPENER CARD - run Sun 12/27 07:36 AM CT | ratings thru 2026-12-26 | 12 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
-Ledger TOTAL: 8 graded | vs bet-at 3-5-0 | vs opener 3-5-0 | 2 pending
+Ledger TOTAL: 9 graded | vs bet-at 4-5-0 | vs opener 3-6-0 | 1 pending
 Ledger SIDE: 6 graded | vs bet-at 4-2-0 | vs opener 4-2-0 | 4 pending
 
 REST PLAYS (home spread)
-  12-27 14:40  OKC @ HOU    HOU -15.5  (opener -7.5; rest away 1 / home 3; model -6.0)
+  12-27 14:40  OKC @ HOU    HOU -16.5  (opener -7.5; rest away 1 / home 3; model -5.9)
   12-27 17:10  WAS @ CLE    CLE -11.5  (opener -11.5; rest away 0 / home 3; model -5.4)
-  12-27 17:10  UTA @ SAC    SAC +2.5  (opener +2.5; rest away 0 / home 3; model +4.3)
-  12-27 20:10  PHI @ LAC    LAC +8.5  (opener +8.5; rest away 1 / home 3; model +2.7)
+  12-27 17:10  UTA @ SAC    SAC +2.0  (opener +2.5; rest away 0 / home 3; model +4.4)
 
-TOTAL PLAYS
-  12-27 14:40  OKC @ HOU    OVER   217.5  (model 224.4, edge +6.9; opener 222.5)  [REST+2 HOME]
+TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-27 14:40  OKC @ HOU     224.4 /  217.5 /  222.5   +6.9  109.2-115.2   -6.0 / -15.5  1-3  REST+2 HOME
-  12-27 17:10  BKN @ NYK     210.9 /  213.5 /  214.5   -2.6  102.1-108.8   -6.6 / -11.5  0-1  b2b:BKN
-  12-27 17:10  CHA @ MIA     223.9 /  219.0 /  219.5   +4.9  110.7-113.2   -2.4 /  -9.5  0-1  b2b:CHA
+  12-27 14:40  OKC @ HOU     224.2 /  219.5 /  222.5   +4.7  109.1-115.1   -5.9 / -16.5  1-3  REST+2 HOME
+  12-27 17:10  BKN @ NYK     210.9 /  212.5 /  214.5   -1.6  102.2-108.8   -6.6 / -11.5  0-1  b2b:BKN
+  12-27 17:10  CHA @ MIA     223.9 /  219.5 /  219.5   +4.4  110.7-113.1   -2.4 /  -9.5  0-1  b2b:CHA
   12-27 17:10  WAS @ CLE     231.5 /  228.5 /  227.8   +3.0  113.0-118.4   -5.4 / -11.5  0-3  REST+2 HOME b2b:WAS
-  12-27 17:10  MIL @ ORL     220.8 /  220.5 /  222.5   +0.3  105.6-115.2   -9.6 /  -7.5  3-0  REST+2 AWAY b2b:ORL
-  12-27 17:10  UTA @ SAC     234.5 /  233.5 /  233.5   +1.0  119.4-115.1   +4.3 /  +2.5  0-3  REST+2 HOME b2b:UTA
-  12-27 18:10  ATL @ SAS     216.0 /  219.5 /  218.5   -3.5  105.1-110.9   -5.8 /  -6.0  0-1  b2b:ATL
+  12-27 17:10  MIL @ ORL     220.8 /  220.5 /  222.5   +0.3  105.6-115.2   -9.5 /  -7.8  3-0  REST+2 AWAY b2b:ORL
+  12-27 17:10  UTA @ SAC     234.5 /  233.8 /  233.5   +0.8  119.4-115.1   +4.4 /  +2.0  0-3  REST+2 HOME b2b:UTA
+  12-27 18:10  ATL @ SAS     216.1 /  221.0 /  218.5   -4.9  105.2-110.9   -5.7 /  -5.5  0-1  b2b:ATL
   12-27 18:10  POR @ DET     217.1 /  217.5 /  217.8   -0.4  106.9-110.2   -3.3 /  -3.5  0-0  b2b:POR,DET
-  12-27 19:10  IND @ DEN     230.7 /  232.5 /  231.0   -1.8  113.9-116.8   -2.9 /  -9.5  0-1  b2b:IND
-  12-27 19:40  MIN @ GSW     226.2 /  226.5 /  224.5   -0.3  115.0-111.2   +3.7 /  +2.0  1-1  
-  12-27 20:10  PHI @ LAC     220.5 /  220.8 /  219.5   -0.3  111.6-108.9   +2.7 /  +8.5  1-3  REST+2 HOME
-  12-27 20:10  MEM @ LAL     224.6 /  221.5 /  220.5   +3.1  112.3-112.3   +0.1 /  -2.5  3-1  REST+2 AWAY
+  12-27 19:10  IND @ DEN     230.7 /  232.5 /  231.0   -1.8  113.9-116.8   -2.9 /  -9.8  0-1  b2b:IND
+  12-27 19:40  MIN @ GSW     226.2 /  225.5 /  224.5   +0.7  115.0-111.2   +3.8 /  +1.5  1-1  
+  12-27 20:10  PHI @ LAC     220.7 /  220.5 /  219.5   +0.2  112.0-108.7   +3.3 /  +8.5  1-0  b2b:LAC
+  12-27 20:10  MEM @ LAL     224.8 /  221.5 /  220.5   +3.3  112.7-112.1   +0.5 /  -2.5  0-1  b2b:MEM
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
