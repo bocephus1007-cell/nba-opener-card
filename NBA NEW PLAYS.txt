@@ -33,3 +33,6 @@ OKC @ HOU OVER 216.5 (model 224.2, tip 14:40 CT)
 PHI @ LAC LAC +8.5 (rest 1-3, tip 20:10 CT)
 --- 12/26 09:44 PM CT
 MEM @ LAC UNDER 227 (model 220.8, tip 21:40 CT)
+--- 12/26 11:39 PM CT
+WAS @ CLE CLE -11.5 (rest 0-3, tip 17:10 CT)
+UTA @ SAC SAC +2.5 (rest 0-3, tip 17:10 CT)
