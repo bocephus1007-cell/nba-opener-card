@@ -29,3 +29,5 @@ GSW @ LAC UNDER 231.5 (model 223.9, tip 21:41 CT)
 OKC @ HOU HOU -7.5 (rest 1-3, tip 14:40 CT)
 --- 12/26 06:45 PM CT
 OKC @ HOU OVER 216.5 (model 224.2, tip 14:40 CT)
+--- 12/26 08:43 PM CT
+PHI @ LAC LAC +8.5 (rest 1-3, tip 20:10 CT)
