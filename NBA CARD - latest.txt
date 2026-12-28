@@ -1,17 +1,17 @@
-NBA OPENER CARD - run Mon 12/28 01:56 PM CT | ratings thru 2026-12-27 | 4 games in next 40h
+NBA OPENER CARD - run Mon 12/28 03:13 PM CT | ratings thru 2026-12-27 | 4 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 11 graded | vs bet-at 6-5-0 | vs opener 4-7-0 | 0 pending
 Ledger SIDE: 10 graded | vs bet-at 6-4-0 | vs opener 6-4-0 | 1 pending
 
 REST PLAYS (home spread)
-  12-28 19:10  CLE @ BOS    BOS -10.0  (opener -10.5; rest away 0 / home 2; model -11.1)
+  12-28 19:10  CLE @ BOS    BOS -9.8  (opener -10.5; rest away 0 / home 2; model -11.1)
 
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-28 18:40  NOP @ TOR     222.2 /  223.2 /  223.5   -1.1  107.9-114.3   -6.4 /  -4.2  1-1  
-  12-28 19:10  CLE @ BOS     222.7 /  222.5 /  223.5   +0.2  105.8-116.9  -11.1 / -10.0  0-2  REST+2 HOME b2b:CLE
+  12-28 18:40  NOP @ TOR     222.2 /  222.5 /  223.5   -0.3  107.9-114.3   -6.4 /  -4.5  1-1  
+  12-28 19:10  CLE @ BOS     222.7 /  222.5 /  223.5   +0.2  105.8-116.9  -11.1 /  -9.8  0-2  REST+2 HOME b2b:CLE
   12-28 20:10  GSW @ PHX     222.4 /  219.5 /  218.5   +2.9  110.6-111.8   -1.2 /  -9.5  0-1  b2b:GSW
-  12-28 21:40  MIN @ DEN     229.4 /  230.5 /  229.5   -1.1  114.5-114.9   -0.5 /  -5.5  0-0  b2b:MIN,DEN
+  12-28 21:40  MIN @ DEN     229.4 /  229.5 /  229.5   -0.1  114.5-114.9   -0.5 /  -5.5  0-0  b2b:MIN,DEN
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
