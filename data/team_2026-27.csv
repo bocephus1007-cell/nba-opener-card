@@ -931,3 +931,27 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,PHX,Phoenix Suns,espn401910193,2026-12-26,PHX @ DAL,,240,42,86,,,,,10,16,,14,,,,,,11,,109,,,Regular Season
 ,,LAC,LA Clippers,espn401910194,2026-12-26,LAC vs. MEM,,240,31,80,,,,,31,41,,16,,,,,,18,,100,,,Regular Season
 ,,MEM,Memphis Grizzlies,espn401910194,2026-12-26,MEM @ LAC,,240,45,90,,,,,23,29,,6,,,,,,10,,122,,,Regular Season
+,,HOU,Houston Rockets,espn401910195,2026-12-27,HOU vs. OKC,,240,33,81,,,,,31,38,,14,,,,,,12,,102,,,Regular Season
+,,OKC,Oklahoma City Thunder,espn401910195,2026-12-27,OKC @ HOU,,240,43,88,,,,,15,22,,8,,,,,,12,,119,,,Regular Season
+,,CLE,Cleveland Cavaliers,espn401910196,2026-12-27,CLE vs. WAS,,240,47,88,,,,,17,22,,8,,,,,,12,,123,,,Regular Season
+,,WAS,Washington Wizards,espn401910196,2026-12-27,WAS @ CLE,,240,39,90,,,,,8,9,,9,,,,,,21,,104,,,Regular Season
+,,MIA,Miami Heat,espn401910197,2026-12-27,MIA vs. CHA,,240,42,85,,,,,23,30,,10,,,,,,5,,123,,,Regular Season
+,,CHA,Charlotte Hornets,espn401910197,2026-12-27,CHA @ MIA,,240,41,80,,,,,28,32,,4,,,,,,6,,129,,,Regular Season
+,,NYK,New York Knicks,espn401910198,2026-12-27,NYK vs. BKN,,240,42,85,,,,,18,20,,9,,,,,,9,,115,,,Regular Season
+,,BKN,Brooklyn Nets,espn401910198,2026-12-27,BKN @ NYK,,240,38,91,,,,,12,21,,14,,,,,,14,,106,,,Regular Season
+,,ORL,Orlando Magic,espn401910199,2026-12-27,ORL vs. MIL,,240,40,81,,,,,19,21,,12,,,,,,15,,113,,,Regular Season
+,,MIL,Milwaukee Bucks,espn401910199,2026-12-27,MIL @ ORL,,240,31,80,,,,,20,26,,11,,,,,,16,,92,,,Regular Season
+,,SAC,Sacramento Kings,espn401910200,2026-12-27,SAC vs. UTA,,240,40,85,,,,,26,29,,12,,,,,,11,,117,,,Regular Season
+,,UTA,Utah Jazz,espn401910200,2026-12-27,UTA @ SAC,,240,46,91,,,,,16,19,,11,,,,,,10,,122,,,Regular Season
+,,DET,Detroit Pistons,espn401910201,2026-12-27,DET vs. POR,,240,36,89,,,,,20,26,,15,,,,,,15,,104,,,Regular Season
+,,POR,Portland Trail Blazers,espn401910201,2026-12-27,POR @ DET,,240,32,78,,,,,20,29,,10,,,,,,24,,97,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910202,2026-12-27,SAS vs. ATL,,240,47,92,,,,,16,24,,12,,,,,,8,,132,,,Regular Season
+,,ATL,Atlanta Hawks,espn401910202,2026-12-27,ATL @ SAS,,240,32,93,,,,,23,27,,17,,,,,,9,,96,,,Regular Season
+,,DEN,Denver Nuggets,espn401910203,2026-12-27,DEN vs. IND,,240,45,93,,,,,25,27,,12,,,,,,9,,125,,,Regular Season
+,,IND,Indiana Pacers,espn401910203,2026-12-27,IND @ DEN,,240,39,79,,,,,11,18,,9,,,,,,21,,102,,,Regular Season
+,,GSW,Golden State Warriors,espn401910204,2026-12-27,GSW vs. MIN,,240,35,96,,,,,18,20,,16,,,,,,13,,105,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401910204,2026-12-27,MIN @ GSW,,240,41,87,,,,,12,19,,10,,,,,,20,,104,,,Regular Season
+,,LAC,LA Clippers,espn401910205,2026-12-27,LAC vs. PHI,,240,40,91,,,,,17,24,,10,,,,,,11,,117,,,Regular Season
+,,PHI,Philadelphia 76ers,espn401910205,2026-12-27,PHI @ LAC,,240,43,86,,,,,14,15,,7,,,,,,15,,119,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401910206,2026-12-27,LAL vs. MEM,,240,39,83,,,,,19,24,,13,,,,,,14,,110,,,Regular Season
+,,MEM,Memphis Grizzlies,espn401910206,2026-12-27,MEM @ LAL,,240,33,80,,,,,23,28,,13,,,,,,16,,98,,,Regular Season
