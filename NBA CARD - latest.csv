@@ -1,3 +1,3 @@
 event_id,tip_ct,game,home,away,model_total,open_total,cur_total,edge_cur,edge_open,pick,model_home_tt,model_away_tt,model_spread,open_spread,cur_spread,rest_home,rest_away,b2b,rest_flag,games_min
-ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-28 18:40,NOP @ TOR,TOR,NOP,221.9,223.5,223.5,-1.6,-1.6,,114.1,107.8,-6.2,-6.5,-6.0,1,1,,,31
-c8af0d9a043ca46ba977a5446546b950,2026-12-28 19:10,CLE @ BOS,BOS,CLE,222.9,223.5,223.5,-0.6,-0.6,,117.1,105.8,-11.2,-10.5,-10.5,2,4,,,31
+ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-28 18:40,NOP @ TOR,TOR,NOP,221.9,223.5,223.5,-1.6,-1.6,,114.1,107.8,-6.2,-6.5,-5.75,1,1,,,31
+c8af0d9a043ca46ba977a5446546b950,2026-12-28 19:10,CLE @ BOS,BOS,CLE,222.9,223.5,223.0,-0.1,-0.6,,117.1,105.8,-11.2,-10.5,-10.5,2,4,,,31
