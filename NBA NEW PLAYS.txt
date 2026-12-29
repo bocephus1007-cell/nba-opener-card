@@ -40,3 +40,5 @@ UTA @ SAC SAC +2.5 (rest 0-3, tip 17:10 CT)
 CHA @ MIA OVER 217.5 (model 223.9, tip 17:10 CT)
 --- 12/27 11:40 PM CT
 CLE @ BOS BOS -10.5 (rest 0-2, tip 19:10 CT)
+--- 12/28 09:11 PM CT
+BKN @ POR UNDER 222.25 (model 215.9, tip 21:10 CT)

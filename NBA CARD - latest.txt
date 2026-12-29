@@ -1,20 +1,22 @@
-NBA OPENER CARD - run Mon 12/28 07:18 PM CT | ratings thru 2026-12-27 | 8 games in next 40h
+NBA OPENER CARD - run Mon 12/28 09:11 PM CT | ratings thru 2026-12-27 | 9 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
-Ledger TOTAL: 11 graded | vs bet-at 6-5-0 | vs opener 4-7-0 | 0 pending
+Ledger TOTAL: 11 graded | vs bet-at 6-5-0 | vs opener 4-7-0 | 1 pending
 Ledger SIDE: 10 graded | vs bet-at 6-4-0 | vs opener 6-4-0 | 1 pending
 
 REST PLAYS: none
 
-TOTAL PLAYS: none at 6+ right now
+TOTAL PLAYS
+  12-29 21:10  BKN @ POR    UNDER  222.2  (model 215.9, edge -6.4; opener 222.2)
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-28 20:10  GSW @ PHX     222.4 /  219.5 /  218.5   +2.9  110.6-111.8   -1.2 /  -8.8  0-1  b2b:GSW
   12-28 21:40  MIN @ DEN     229.4 /  229.5 /  229.5   -0.1  114.5-114.9   -0.5 /  -6.5  0-0  b2b:MIN,DEN
-  12-29 18:10  CHI @ ATL     231.3 /  231.5 /  231.5   -0.2  113.2-118.2   -5.0 /  -4.5  2-1  
+  12-29 18:10  CHI @ ATL     231.3 /  231.5 /  231.5   -0.2  113.2-118.2   -5.0 /  -4.8  2-1  
   12-29 18:10  ORL @ CHA     210.2 /  206.5 /  206.5   +3.7  105.5-104.8   +0.7 /  -1.5  1-1  
   12-29 18:10  LAC @ IND     223.7 /  224.5 /  224.5   -0.8  108.5-115.2   -6.6 /  -6.5  1-1  
   12-29 19:10  MIA @ DAL     235.8 /  231.5 /  230.5   +4.3  116.1-119.7   -3.7 /  +1.5  1-2  
   12-29 19:10  SAS @ MEM     214.1 /  217.5 /  217.5   -3.4  108.8-105.3   +3.5 /  +5.5  1-1  
-  12-29 19:10  MIL @ OKC     226.3 /  224.5 /  224.5   +1.8  106.5-119.8  -13.3 / -12.5  1-1  
+  12-29 19:10  MIL @ OKC     226.3 /  224.5 /  224.5   +1.8  106.5-119.8  -13.3 / -12.2  1-1  
+  12-29 21:10  BKN @ POR     215.9 /  222.2 /  222.2   -6.4  104.7-111.2   -6.6 /  -5.5  1-1  
+  12-29 21:40  HOU @ LAL     224.7 /  225.5 /  225.5   -0.8  113.9-110.8   +3.1 /  +1.5  1-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
