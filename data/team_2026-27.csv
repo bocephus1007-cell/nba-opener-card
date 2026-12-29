@@ -955,3 +955,9 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,PHI,Philadelphia 76ers,espn401910205,2026-12-27,PHI @ LAC,,240,43,86,,,,,14,15,,7,,,,,,15,,119,,,Regular Season
 ,,LAL,Los Angeles Lakers,espn401910206,2026-12-27,LAL vs. MEM,,240,39,83,,,,,19,24,,13,,,,,,14,,110,,,Regular Season
 ,,MEM,Memphis Grizzlies,espn401910206,2026-12-27,MEM @ LAL,,240,33,80,,,,,23,28,,13,,,,,,16,,98,,,Regular Season
+,,TOR,Toronto Raptors,espn401910207,2026-12-28,TOR vs. NOP,,240,42,90,,,,,14,25,,15,,,,,,17,,108,,,Regular Season
+,,NOP,New Orleans Pelicans,espn401910207,2026-12-28,NOP @ TOR,,240,35,75,,,,,16,21,,9,,,,,,21,,95,,,Regular Season
+,,BOS,Boston Celtics,espn401910208,2026-12-28,BOS vs. CLE,,240,47,94,,,,,19,29,,15,,,,,,13,,134,,,Regular Season
+,,CLE,Cleveland Cavaliers,espn401910208,2026-12-28,CLE @ BOS,,240,39,84,,,,,26,33,,11,,,,,,13,,120,,,Regular Season
+,,PHX,Phoenix Suns,espn401910209,2026-12-28,PHX vs. GSW,,240,43,92,,,,,12,18,,10,,,,,,11,,110,,,Regular Season
+,,GSW,Golden State Warriors,espn401910209,2026-12-28,GSW @ PHX,,240,39,83,,,,,19,24,,12,,,,,,17,,107,,,Regular Season
