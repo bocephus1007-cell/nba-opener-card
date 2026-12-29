@@ -961,3 +961,5 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,CLE,Cleveland Cavaliers,espn401910208,2026-12-28,CLE @ BOS,,240,39,84,,,,,26,33,,11,,,,,,13,,120,,,Regular Season
 ,,PHX,Phoenix Suns,espn401910209,2026-12-28,PHX vs. GSW,,240,43,92,,,,,12,18,,10,,,,,,11,,110,,,Regular Season
 ,,GSW,Golden State Warriors,espn401910209,2026-12-28,GSW @ PHX,,240,39,83,,,,,19,24,,12,,,,,,17,,107,,,Regular Season
+,,DEN,Denver Nuggets,espn401910210,2026-12-28,DEN vs. MIN,,240,37,95,,,,,14,18,,12,,,,,,13,,101,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401910210,2026-12-28,MIN @ DEN,,240,44,90,,,,,14,18,,13,,,,,,23,,113,,,Regular Season
