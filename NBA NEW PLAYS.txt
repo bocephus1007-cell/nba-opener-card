@@ -44,3 +44,5 @@ CLE @ BOS BOS -10.5 (rest 0-2, tip 19:10 CT)
 BKN @ POR UNDER 222.25 (model 215.9, tip 21:10 CT)
 --- 12/29 09:26 AM CT
 ORL @ CHA OVER 203.5 (model 210.2, tip 18:10 CT)
+--- 12/29 11:23 AM CT
+PHI @ SAC UNDER 231.5 (model 225.5, tip 21:10 CT)
