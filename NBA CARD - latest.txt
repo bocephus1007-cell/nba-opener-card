@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Wed 12/30 08:40 AM CT | ratings thru 2026-12-29 | 6 games in next 40h
+NBA OPENER CARD - run Wed 12/30 10:23 AM CT | ratings thru 2026-12-29 | 6 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 14 graded | vs bet-at 7-7-0 | vs opener 5-9-0 | 0 pending
 Ledger SIDE: 11 graded | vs bet-at 7-4-0 | vs opener 7-4-0 | 1 pending
@@ -9,10 +9,10 @@ TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
   12-30 18:10  NOP @ DET     219.1 /  219.5 /  220.5   -0.4  103.9-115.3  -11.4 /  -9.0  1-2  
-  12-30 18:40  WAS @ TOR     222.2 /  219.5 /  220.5   +2.7  108.1-114.1   -6.1 /  -7.5  2-1  
-  12-30 19:10  BOS @ CHI     225.5 /  226.0 /  226.5   -0.5  117.6-107.9   +9.7 / +12.0  1-0  b2b:CHI
-  12-30 20:10  NYK @ UTA     225.0 /  226.2 /  226.5   -1.2  114.9-110.2   +4.7 /  +4.5  2-2  
-  12-30 20:10  PHI @ PHX     220.4 /  219.5 /  219.5   +0.9  109.9-110.5   -0.7 /  -3.5  0-1  b2b:PHI
-  12-30 21:10  HOU @ GSW     225.8 /  221.5 /  219.5   +4.3  115.9-109.9   +5.9 /  +7.5  0-1  b2b:HOU
+  12-30 18:40  WAS @ TOR     222.2 /  218.5 /  220.5   +3.7  108.1-114.1   -6.1 /  -8.0  2-1  
+  12-30 19:10  BOS @ CHI     225.5 /  226.5 /  226.5   -1.0  117.6-107.9   +9.7 / +12.0  1-0  b2b:CHI
+  12-30 20:10  NYK @ UTA     225.0 /  225.5 /  226.5   -0.5  114.9-110.2   +4.7 /  +4.5  2-2  
+  12-30 20:10  PHI @ PHX     220.4 /  220.0 /  219.5   +0.4  109.9-110.5   -0.7 /  -3.5  0-1  b2b:PHI
+  12-30 21:10  HOU @ GSW     225.8 /  221.5 /  219.5   +4.3  115.9-109.9   +5.9 /  +8.0  0-1  b2b:HOU
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
