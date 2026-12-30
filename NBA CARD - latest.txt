@@ -1,18 +1,21 @@
-NBA OPENER CARD - run Tue 12/29 07:55 PM CT | ratings thru 2026-12-28 | 5 games in next 40h
+NBA OPENER CARD - run Tue 12/29 08:47 PM CT | ratings thru 2026-12-28 | 7 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 11 graded | vs bet-at 6-5-0 | vs opener 4-7-0 | 3 pending
-Ledger SIDE: 11 graded | vs bet-at 7-4-0 | vs opener 7-4-0 | 0 pending
+Ledger SIDE: 11 graded | vs bet-at 7-4-0 | vs opener 7-4-0 | 1 pending
 
-REST PLAYS: none
+REST PLAYS (home spread)
+  12-30 19:10  BOS @ CHI    CHI +11.5  (opener +11.5; rest away 1 / home 3; model +9.8)
 
 TOTAL PLAYS
-  12-29 21:10  BKN @ POR    UNDER  223.5  (model 216.0, edge -7.5; opener 222.2)
+  12-29 21:10  BKN @ POR    UNDER  223.2  (model 216.0, edge -7.3; opener 222.2)
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-29 21:10  BKN @ POR     216.0 /  223.5 /  222.2   -7.5  104.7-111.3   -6.6 /  -9.5  1-1  
-  12-29 21:10  PHI @ SAC     225.5 /  227.5 /  227.5   -2.0  116.2-109.3   +6.9 /  +8.5  1-1  
-  12-29 21:40  HOU @ LAL     224.9 /  225.0 /  225.5   -0.1  114.0-110.9   +3.1 /  +2.5  1-1  
+  12-29 21:10  BKN @ POR     216.0 /  223.2 /  222.2   -7.3  104.7-111.3   -6.6 /  -9.5  1-1  
+  12-29 21:10  PHI @ SAC     225.5 /  228.5 /  227.5   -3.0  116.2-109.3   +6.9 / +10.5  1-1  
+  12-29 21:40  HOU @ LAL     224.9 /  226.2 /  225.5   -1.4  114.0-110.9   +3.1 /  +1.2  1-1  
   12-30 18:10  NOP @ DET     219.5 /  220.5 /  220.5   -1.0  104.1-115.3  -11.2 /  -9.5  1-2  
+  12-30 18:40  WAS @ TOR     222.1 /  220.5 /  220.5   +1.6  108.0-114.0   -6.0 /  -8.5  2-1  
+  12-30 19:10  BOS @ CHI     225.5 /  226.5 /  226.5   -1.0  117.6-107.8   +9.8 / +11.5  1-3  REST+2 HOME
   12-30 20:10  NYK @ UTA     225.2 /  226.5 /  226.5   -1.3  114.9-110.2   +4.7 /  +4.5  2-2  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
