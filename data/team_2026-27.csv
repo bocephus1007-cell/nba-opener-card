@@ -963,3 +963,19 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,GSW,Golden State Warriors,espn401910209,2026-12-28,GSW @ PHX,,240,39,83,,,,,19,24,,12,,,,,,17,,107,,,Regular Season
 ,,DEN,Denver Nuggets,espn401910210,2026-12-28,DEN vs. MIN,,240,37,95,,,,,14,18,,12,,,,,,13,,101,,,Regular Season
 ,,MIN,Minnesota Timberwolves,espn401910210,2026-12-28,MIN @ DEN,,240,44,90,,,,,14,18,,13,,,,,,23,,113,,,Regular Season
+,,ATL,Atlanta Hawks,espn401910211,2026-12-29,ATL vs. CHI,,240,40,98,,,,,17,23,,13,,,,,,14,,112,,,Regular Season
+,,CHI,Chicago Bulls,espn401910211,2026-12-29,CHI @ ATL,,240,41,95,,,,,14,18,,11,,,,,,21,,111,,,Regular Season
+,,CHA,Charlotte Hornets,espn401910212,2026-12-29,CHA vs. ORL,,240,39,78,,,,,11,15,,8,,,,,,16,,102,,,Regular Season
+,,ORL,Orlando Magic,espn401910212,2026-12-29,ORL @ CHA,,240,30,82,,,,,15,25,,14,,,,,,13,,79,,,Regular Season
+,,IND,Indiana Pacers,espn401910213,2026-12-29,IND vs. LAC,,240,45,89,,,,,16,20,,8,,,,,,7,,120,,,Regular Season
+,,LAC,LA Clippers,espn401910213,2026-12-29,LAC @ IND,,240,42,89,,,,,20,22,,12,,,,,,15,,118,,,Regular Season
+,,DAL,Dallas Mavericks,espn401910214,2026-12-29,DAL vs. MIA,,240,39,81,,,,,21,27,,12,,,,,,18,,115,,,Regular Season
+,,MIA,Miami Heat,espn401910214,2026-12-29,MIA @ DAL,,240,34,74,,,,,14,22,,10,,,,,,21,,99,,,Regular Season
+,,MEM,Memphis Grizzlies,espn401910215,2026-12-29,MEM vs. SAS,,240,33,94,,,,,28,35,,21,,,,,,5,,104,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910215,2026-12-29,SAS @ MEM,,240,43,87,,,,,21,23,,10,,,,,,9,,123,,,Regular Season
+,,OKC,Oklahoma City Thunder,espn401910216,2026-12-29,OKC vs. MIL,,240,43,82,,,,,17,22,,7,,,,,,10,,116,,,Regular Season
+,,MIL,Milwaukee Bucks,espn401910216,2026-12-29,MIL @ OKC,,240,36,78,,,,,15,19,,8,,,,,,15,,104,,,Regular Season
+,,POR,Portland Trail Blazers,espn401910217,2026-12-29,POR vs. BKN,,240,50,86,,,,,17,20,,10,,,,,,13,,132,,,Regular Season
+,,BKN,Brooklyn Nets,espn401910217,2026-12-29,BKN @ POR,,240,40,96,,,,,16,21,,16,,,,,,12,,118,,,Regular Season
+,,SAC,Sacramento Kings,espn401910218,2026-12-29,SAC vs. PHI,,240,32,100,,,,,12,18,,16,,,,,,19,,85,,,Regular Season
+,,PHI,Philadelphia 76ers,espn401910218,2026-12-29,PHI @ SAC,,240,44,93,,,,,23,28,,7,,,,,,7,,128,,,Regular Season
