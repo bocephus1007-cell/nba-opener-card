@@ -981,3 +981,15 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,PHI,Philadelphia 76ers,espn401910218,2026-12-29,PHI @ SAC,,240,44,93,,,,,23,28,,7,,,,,,7,,128,,,Regular Season
 ,,LAL,Los Angeles Lakers,espn401910219,2026-12-29,LAL vs. HOU,,240,47,83,,,,,20,25,,11,,,,,,17,,131,,,Regular Season
 ,,HOU,Houston Rockets,espn401910219,2026-12-29,HOU @ LAL,,240,38,79,,,,,22,26,,9,,,,,,19,,113,,,Regular Season
+,,DET,Detroit Pistons,espn401910220,2026-12-30,DET vs. NOP,,240,38,80,,,,,24,28,,7,,,,,,15,,115,,,Regular Season
+,,NOP,New Orleans Pelicans,espn401910220,2026-12-30,NOP @ DET,,240,33,77,,,,,27,42,,10,,,,,,20,,97,,,Regular Season
+,,TOR,Toronto Raptors,espn401910221,2026-12-30,TOR vs. WAS,,240,42,83,,,,,21,29,,11,,,,,,12,,113,,,Regular Season
+,,WAS,Washington Wizards,espn401910221,2026-12-30,WAS @ TOR,,240,33,72,,,,,24,31,,5,,,,,,14,,100,,,Regular Season
+,,CHI,Chicago Bulls,espn401910222,2026-12-30,CHI vs. BOS,,240,31,89,,,,,24,27,,19,,,,,,14,,100,,,Regular Season
+,,BOS,Boston Celtics,espn401910222,2026-12-30,BOS @ CHI,,240,39,90,,,,,19,24,,17,,,,,,14,,115,,,Regular Season
+,,PHX,Phoenix Suns,espn401910223,2026-12-30,PHX vs. PHI,,240,40,82,,,,,22,25,,11,,,,,,14,,123,,,Regular Season
+,,PHI,Philadelphia 76ers,espn401910223,2026-12-30,PHI @ PHX,,240,43,83,,,,,19,24,,7,,,,,,11,,117,,,Regular Season
+,,UTA,Utah Jazz,espn401910224,2026-12-30,UTA vs. NYK,,240,35,84,,,,,24,29,,12,,,,,,17,,111,,,Regular Season
+,,NYK,New York Knicks,espn401910224,2026-12-30,NYK @ UTA,,240,40,84,,,,,24,29,,9,,,,,,13,,115,,,Regular Season
+,,GSW,Golden State Warriors,espn401910225,2026-12-30,GSW vs. HOU,,240,37,91,,,,,20,24,,15,,,,,,15,,106,,,Regular Season
+,,HOU,Houston Rockets,espn401910225,2026-12-30,HOU @ GSW,,240,38,93,,,,,18,27,,16,,,,,,10,,105,,,Regular Season
