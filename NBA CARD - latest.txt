@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Thu 12/31 04:12 PM CT | ratings thru 2026-12-30 | 4 games in next 40h
+NBA OPENER CARD - run Thu 12/31 05:23 PM CT | ratings thru 2026-12-30 | 3 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 15 graded | vs bet-at 7-8-0 | vs opener 5-10-0 | 0 pending
 Ledger SIDE: 12 graded | vs bet-at 7-5-0 | vs opener 7-5-0 | 0 pending
@@ -8,9 +8,8 @@ REST PLAYS: none
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  12-31 17:10  BKN @ SAC     223.3 /  224.5 /  224.5   -1.2  114.2-109.1   +5.1 /  +5.5  1-1  
-  12-31 19:10  LAL @ NOP     225.6 /  225.5 /  226.5   +0.1  117.0-108.5   +8.5 / +10.5  1-0  b2b:NOP
-  12-31 19:10  MIA @ OKC     230.8 /  226.2 /  230.5   +4.6  112.4-118.4   -5.9 /  -2.5  1-1  
-  12-31 20:11  NYK @ PHX     214.6 /  212.0 /  212.5   +2.6  107.9-106.7   +1.2 /  -1.5  0-0  b2b:NYK,PHX
+  12-31 19:10  LAL @ NOP     225.6 /  226.2 /  226.5   -0.7  117.0-108.5   +8.5 / +10.5  1-0  b2b:NOP
+  12-31 19:10  MIA @ OKC     230.8 /  226.5 /  230.5   +4.3  112.4-118.4   -5.9 /  -2.5  1-1  
+  12-31 20:11  NYK @ PHX     214.6 /  212.5 /  212.5   +2.1  107.9-106.7   +1.2 /  -1.5  0-0  b2b:NYK,PHX
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
