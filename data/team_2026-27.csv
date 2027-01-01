@@ -993,3 +993,21 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,NYK,New York Knicks,espn401910224,2026-12-30,NYK @ UTA,,240,40,84,,,,,24,29,,9,,,,,,13,,115,,,Regular Season
 ,,GSW,Golden State Warriors,espn401910225,2026-12-30,GSW vs. HOU,,240,37,91,,,,,20,24,,15,,,,,,15,,106,,,Regular Season
 ,,HOU,Houston Rockets,espn401910225,2026-12-30,HOU @ GSW,,240,38,93,,,,,18,27,,16,,,,,,10,,105,,,Regular Season
+,,CHA,Charlotte Hornets,espn401910226,2026-12-31,CHA vs. SAS,,240,33,78,,,,,15,18,,8,,,,,,15,,93,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910226,2026-12-31,SAS @ CHA,,240,40,81,,,,,21,25,,9,,,,,,10,,115,,,Regular Season
+,,ATL,Atlanta Hawks,espn401910227,2026-12-31,ATL vs. MIL,,240,50,100,,,,,10,13,,14,,,,,,9,,128,,,Regular Season
+,,MIL,Milwaukee Bucks,espn401910227,2026-12-31,MIL @ ATL,,240,41,91,,,,,12,15,,9,,,,,,14,,111,,,Regular Season
+,,CLE,Cleveland Cavaliers,espn401910228,2026-12-31,CLE vs. LAC,,240,51,89,,,,,20,24,,9,,,,,,11,,135,,,Regular Season
+,,LAC,LA Clippers,espn401910228,2026-12-31,LAC @ CLE,,240,43,87,,,,,23,27,,9,,,,,,13,,123,,,Regular Season
+,,IND,Indiana Pacers,espn401910229,2026-12-31,IND vs. ORL,,240,43,85,,,,,17,23,,8,,,,,,15,,110,,,Regular Season
+,,ORL,Orlando Magic,espn401910229,2026-12-31,ORL @ IND,,240,50,88,,,,,15,22,,8,,,,,,13,,135,,,Regular Season
+,,MIN,Minnesota Timberwolves,espn401910230,2026-12-31,MIN vs. DEN,,240,46,101,,,,,11,24,,19,,,,,,17,,114,,,Regular Season
+,,DEN,Denver Nuggets,espn401910230,2026-12-31,DEN @ MIN,,240,43,84,,,,,26,33,,8,,,,,,12,,123,,,Regular Season
+,,SAC,Sacramento Kings,espn401910231,2026-12-31,SAC vs. BKN,,240,41,89,,,,,16,18,,15,,,,,,16,,105,,,Regular Season
+,,BKN,Brooklyn Nets,espn401910231,2026-12-31,BKN @ SAC,,240,46,94,,,,,15,20,,8,,,,,,8,,129,,,Regular Season
+,,NOP,New Orleans Pelicans,espn401910232,2026-12-31,NOP vs. LAL,,240,42,88,,,,,22,28,,15,,,,,,17,,111,,,Regular Season
+,,LAL,Los Angeles Lakers,espn401910232,2026-12-31,LAL @ NOP,,240,40,83,,,,,23,29,,10,,,,,,18,,116,,,Regular Season
+,,OKC,Oklahoma City Thunder,espn401910233,2026-12-31,OKC vs. MIA,,240,37,84,,,,,22,28,,7,,,,,,10,,114,,,Regular Season
+,,MIA,Miami Heat,espn401910233,2026-12-31,MIA @ OKC,,240,37,75,,,,,20,30,,7,,,,,,16,,109,,,Regular Season
+,,PHX,Phoenix Suns,espn401910234,2026-12-31,PHX vs. NYK,,240,44,89,,,,,18,23,,18,,,,,,12,,121,,,Regular Season
+,,NYK,New York Knicks,espn401910234,2026-12-31,NYK @ PHX,,240,34,77,,,,,23,30,,11,,,,,,13,,102,,,Regular Season
