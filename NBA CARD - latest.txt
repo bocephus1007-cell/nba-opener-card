@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Fri 01/01 07:51 PM CT | ratings thru 2026-12-31 | 8 games in next 40h
+NBA OPENER CARD - run Fri 01/01 08:42 PM CT | ratings thru 2026-12-31 | 8 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 15 graded | vs bet-at 7-8-0 | vs opener 5-10-0 | 0 pending
 Ledger SIDE: 12 graded | vs bet-at 7-5-0 | vs opener 7-5-0 | 0 pending
@@ -8,13 +8,13 @@ REST PLAYS: none
 TOTAL PLAYS: none at 6+ right now
 
 ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals away-home | model spread / cur | rest a-h | flags)
-  01-01 20:40  BOS @ UTA     227.9 /  223.5 /  224.5   +4.4  120.1-107.7  +12.4 /  +8.5  1-1  
-  01-02 12:10  CLE @ CHA     223.7 /  219.5 /  219.5   +4.2  111.3-112.4   -1.1 /  +2.5  1-1  
+  01-01 20:42  BOS @ UTA     227.9 /  227.8 /  224.5   +0.1  120.1-107.7  +12.4 /  +9.5  1-1  
+  01-02 12:10  CLE @ CHA     223.7 /  218.5 /  219.5   +5.2  111.3-112.4   -1.1 /  +2.5  1-1  
   01-02 16:10  NYK @ DEN     222.0 /  224.5 /  223.8   -2.5  109.6-112.4   -2.8 /  -4.5  1-1  
   01-02 18:10  MIN @ IND     226.2 /  226.5 /  226.5   -0.3  114.9-111.3   +3.6 /  +2.5  1-1  
-  01-02 18:10  MIA @ NOP     230.8 /  231.5 /  231.5   -0.7  117.6-113.2   +4.4 /  +5.5  1-1  
+  01-02 18:10  MIA @ NOP     230.8 /  231.5 /  231.5   -0.7  117.6-113.2   +4.4 /  +6.0  1-1  
   01-02 19:10  LAL @ CHI     231.1 /  232.5 /  232.5   -1.4  117.3-113.7   +3.6 /  +7.5  1-2  
-  01-02 19:40  BKN @ GSW     221.8 /  225.5 /  225.5   -3.7  108.8-113.0   -4.2 /  -8.5  1-2  
-  01-02 20:10  SAC @ PHX     224.9 /  224.5 /  224.5   +0.4  106.3-118.6  -12.3 / -12.5  1-1  
+  01-02 19:40  BKN @ GSW     221.8 /  226.0 /  225.5   -4.2  108.8-113.0   -4.2 /  -8.5  1-2  
+  01-02 20:10  SAC @ PHX     224.9 /  225.2 /  224.5   -0.3  106.3-118.6  -12.3 / -13.0  1-1  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
