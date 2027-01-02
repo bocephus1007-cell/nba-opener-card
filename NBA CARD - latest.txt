@@ -1,4 +1,4 @@
-NBA OPENER CARD - run Fri 01/01 04:47 PM CT | ratings thru 2026-12-31 | 5 games in next 40h
+NBA OPENER CARD - run Fri 01/01 06:05 PM CT | ratings thru 2026-12-31 | 9 games in next 40h
 Plays: (1) |model total - line| >= 6 -> toward model  (2) home 2+ more days rest -> home spread. Edges live at the OPENER: bet early.
 Ledger TOTAL: 15 graded | vs bet-at 7-8-0 | vs opener 5-10-0 | 0 pending
 Ledger SIDE: 12 graded | vs bet-at 7-5-0 | vs opener 7-5-0 | 0 pending
@@ -12,6 +12,10 @@ ALL GAMES  (tip CT | game | model tot / cur / open | edge | model team totals aw
   01-01 18:40  LAC @ TOR     220.8 /  218.5 /  217.5   +2.3  107.3-113.5   -6.2 /  -9.5  0-1  b2b:LAC
   01-01 19:10  PHI @ MIL     226.7 /  229.5 /  225.5   -2.8  116.6-110.0   +6.6 / +11.5  1-0  b2b:MIL
   01-01 19:40  DAL @ HOU     225.2 /  219.5 /  222.5   +5.7  110.0-115.2   -5.2 / -13.5  2-1  
-  01-01 20:40  BOS @ UTA     227.9 /  224.5 /  224.5   +3.4  120.1-107.7  +12.4 /  +8.5  1-1  
+  01-01 20:40  BOS @ UTA     227.9 /  223.5 /  224.5   +4.4  120.1-107.7  +12.4 /  +8.5  1-1  
+  01-02 16:10  NYK @ DEN     222.0 /  223.8 /  223.8   -1.7  109.6-112.4   -2.8 /  -5.0  1-1  
+  01-02 18:10  MIN @ IND     226.2 /  226.5 /  226.5   -0.3  114.9-111.3   +3.6 /  +2.5  1-1  
+  01-02 18:10  MIA @ NOP     230.8 /  231.5 /  231.5   -0.7  117.6-113.2   +4.4 /  +5.5  1-1  
+  01-02 19:10  LAL @ CHI     231.1 /  232.5 /  232.5   -1.4  117.3-113.7   +3.6 /  +7.5  1-2  
 
 Not in the model yet: tonight's injury report. Check it before betting; a star ruled OUT after the open can explain an edge.
