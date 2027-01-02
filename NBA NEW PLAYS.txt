@@ -50,3 +50,5 @@ PHI @ SAC UNDER 231.5 (model 225.5, tip 21:10 CT)
 BOS @ CHI CHI +11.5 (rest 1-3, tip 19:10 CT)
 --- 12/30 04:28 PM CT
 HOU @ GSW OVER 219.75 (model 225.8, tip 21:10 CT)
+--- 01/01 10:43 PM CT
+CLE @ CHA OVER 217.5 (model 223.7, tip 12:10 CT)
