@@ -1011,3 +1011,15 @@ SEASON_ID,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,F
 ,,MIA,Miami Heat,espn401910233,2026-12-31,MIA @ OKC,,240,37,75,,,,,20,30,,7,,,,,,16,,109,,,Regular Season
 ,,PHX,Phoenix Suns,espn401910234,2026-12-31,PHX vs. NYK,,240,44,89,,,,,18,23,,18,,,,,,12,,121,,,Regular Season
 ,,NYK,New York Knicks,espn401910234,2026-12-31,NYK @ PHX,,240,34,77,,,,,23,30,,11,,,,,,13,,102,,,Regular Season
+,,WAS,Washington Wizards,espn401910235,2027-01-01,WAS vs. SAS,,240,34,83,,,,,21,22,,10,,,,,,14,,101,,,Regular Season
+,,SAS,San Antonio Spurs,espn401910235,2027-01-01,SAS @ WAS,,240,44,84,,,,,21,27,,11,,,,,,12,,120,,,Regular Season
+,,DET,Detroit Pistons,espn401910236,2027-01-01,DET vs. ORL,,240,47,90,,,,,13,18,,11,,,,,,7,,119,,,Regular Season
+,,ORL,Orlando Magic,espn401910236,2027-01-01,ORL @ DET,,240,36,79,,,,,18,24,,8,,,,,,12,,104,,,Regular Season
+,,TOR,Toronto Raptors,espn401910237,2027-01-01,TOR vs. LAC,,240,45,93,,,,,23,27,,11,,,,,,9,,130,,,Regular Season
+,,LAC,LA Clippers,espn401910237,2027-01-01,LAC @ TOR,,240,33,81,,,,,18,23,,9,,,,,,20,,95,,,Regular Season
+,,MIL,Milwaukee Bucks,espn401910238,2027-01-01,MIL vs. PHI,,240,36,85,,,,,17,22,,14,,,,,,12,,101,,,Regular Season
+,,PHI,Philadelphia 76ers,espn401910238,2027-01-01,PHI @ MIL,,240,40,76,,,,,25,29,,8,,,,,,10,,113,,,Regular Season
+,,HOU,Houston Rockets,espn401910239,2027-01-01,HOU vs. DAL,,240,40,81,,,,,13,17,,10,,,,,,18,,104,,,Regular Season
+,,DAL,Dallas Mavericks,espn401910239,2027-01-01,DAL @ HOU,,240,42,85,,,,,23,29,,16,,,,,,11,,114,,,Regular Season
+,,UTA,Utah Jazz,espn401910240,2027-01-01,UTA vs. BOS,,240,36,86,,,,,19,21,,8,,,,,,11,,107,,,Regular Season
+,,BOS,Boston Celtics,espn401910240,2027-01-01,BOS @ UTA,,240,42,87,,,,,21,24,,10,,,,,,15,,121,,,Regular Season
